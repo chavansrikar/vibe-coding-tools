@@ -7,6 +7,10 @@
 > [!NOTE]
 > Free plans, credits, and limits change frequently. Every guide links to the official pricing page — always verify before relying on a free tier.
 
+## Download the PDF
+
+[Download the complete 13-page PDF guide](docs/Free_Vibe_Coding_Tools.pdf) — same 155 tools, with free status, key limits, and advantages in a printable reference.
+
 ## Quick start (3 steps)
 
 1. **No coding yet?** Open [ChatGPT](docs/tools/chatgpt.md) or [Claude](docs/tools/claude.md) and ask it to explain any term you don't know.
