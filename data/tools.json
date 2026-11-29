@@ -1,0 +1,1900 @@
+{
+  "categories": [
+    {
+      "key": "all-in-one",
+      "title": "All-in-one prompt → app builders",
+      "description": "Build a complete app from a single prompt — best first stop for beginners."
+    },
+    {
+      "key": "ai-editors",
+      "title": "AI code editors & IDEs",
+      "description": "Editors with built-in AI chat and agents that work on real project files."
+    },
+    {
+      "key": "cli-agents",
+      "title": "Terminal / CLI AI agents",
+      "description": "Command-line agents that can read, write, and run code across a whole project."
+    },
+    {
+      "key": "ai-chat",
+      "title": "General AI chat (code with prompts)",
+      "description": "Zero-setup chat assistants for generating code and understanding errors."
+    },
+    {
+      "key": "ui-website",
+      "title": "UI, website & design generators",
+      "description": "Turn prompts into interfaces, websites, mockups, and visual assets."
+    },
+    {
+      "key": "no-code",
+      "title": "No-code & low-code app builders",
+      "description": "Visual builders with AI assistance — little or no hand-written code."
+    },
+    {
+      "key": "automation",
+      "title": "Workflow & automation builders",
+      "description": "Describe automations in plain language and connect your apps."
+    },
+    {
+      "key": "ai-agents",
+      "title": "AI-app / agent builders",
+      "description": "Frameworks and visual tools for building apps powered by LLMs."
+    },
+    {
+      "key": "games",
+      "title": "Game, 3D & creative builders",
+      "description": "Generate games, worlds, and game art from prompts."
+    },
+    {
+      "key": "local-models",
+      "title": "Local & self-hosted coding models",
+      "description": "Run coding models on your own machine — private and free."
+    },
+    {
+      "key": "learn",
+      "title": "Learn while you vibe",
+      "description": "Free structured resources to understand what the AI is writing."
+    }
+  ],
+  "tools": [
+    {
+      "name": "Lovable",
+      "slug": "lovable",
+      "category": "all-in-one",
+      "description": "Describe an app in plain English and get a full working web app with a visual editor. The most beginner-friendly prompt-to-app tool.",
+      "url": "https://lovable.dev",
+      "pricing": "https://lovable.dev/pricing",
+      "free_status": "Free credits",
+      "limits": "Free credits on signup; free projects may be public. Paid plans add private projects and more credits.",
+      "best_for": "Your first app from one sentence"
+    },
+    {
+      "name": "Bolt.new",
+      "slug": "bolt-new",
+      "category": "all-in-one",
+      "description": "Prompt → a complete full-stack app running instantly in the browser, with no local setup.",
+      "url": "https://bolt.new",
+      "pricing": "https://bolt.new/pricing",
+      "free_status": "Free credits",
+      "limits": "Daily free tokens; free workspaces are public. More tokens with paid plans.",
+      "best_for": "Instant full-stack prototypes"
+    },
+    {
+      "name": "Replit Agent",
+      "slug": "replit-agent",
+      "category": "all-in-one",
+      "description": "Cloud IDE where an AI agent builds, runs, and deploys apps from a plain-language prompt.",
+      "url": "https://replit.com",
+      "pricing": "https://replit.com/pricing",
+      "free_status": "Free tier",
+      "limits": "Free plan includes limited agent credits; always-on deployments and more compute require paid.",
+      "best_for": "Build and host in one place"
+    },
+    {
+      "name": "Emergent",
+      "slug": "emergent",
+      "category": "all-in-one",
+      "description": "Prompt-based full-stack app builder with one-click deployment.",
+      "url": "https://emergent.sh",
+      "pricing": "https://emergent.sh/pricing",
+      "free_status": "Free credits",
+      "limits": "Free credits at signup; deployment limits on the free tier.",
+      "best_for": "Prompt-to-deploy experiments"
+    },
+    {
+      "name": "Lovable Spark",
+      "slug": "lovable-spark",
+      "category": "all-in-one",
+      "description": "A lightweight prompt playground from Lovable for trying quick app ideas.",
+      "url": "https://lovable.dev",
+      "pricing": "https://lovable.dev/pricing",
+      "free_status": "Free / varies",
+      "limits": "Access and limits vary; check the official site.",
+      "best_for": "Quick idea sketches"
+    },
+    {
+      "name": "Softgen",
+      "slug": "softgen",
+      "category": "all-in-one",
+      "description": "Turn an idea into a full-stack app with database and authentication included.",
+      "url": "https://softgen.ai",
+      "pricing": "https://softgen.ai/pricing",
+      "free_status": "Free trial credits",
+      "limits": "Free trial credits; ongoing use requires a paid plan.",
+      "best_for": "Apps needing login + data"
+    },
+    {
+      "name": "Dyad",
+      "slug": "dyad",
+      "category": "all-in-one",
+      "description": "Open-source, local Lovable-style app builder that runs on your own machine.",
+      "url": "https://dyad.sh",
+      "pricing": "https://dyad.sh/pricing",
+      "free_status": "Open source",
+      "limits": "Free software; you bring your own model API key (free model options exist).",
+      "best_for": "Privacy-focused local building"
+    },
+    {
+      "name": "Lyzr Studio",
+      "slug": "lyzr-studio",
+      "category": "all-in-one",
+      "description": "Build AI agents and simple apps from prompts with a visual studio.",
+      "url": "https://lyzr.ai",
+      "pricing": "https://lyzr.ai/pricing",
+      "free_status": "Free credits",
+      "limits": "Free credits at signup; heavier usage requires paid plans.",
+      "best_for": "AI agent prototypes"
+    },
+    {
+      "name": "Codiga",
+      "slug": "codiga",
+      "category": "all-in-one",
+      "description": "Code snippet library with AI-assisted generation and reuse.",
+      "url": "https://codiga.io",
+      "pricing": "https://codiga.io/pricing",
+      "free_status": "Free tier",
+      "limits": "Free tier for individuals; team features are paid.",
+      "best_for": "Reusable code snippets"
+    },
+    {
+      "name": "AppFlowy AI",
+      "slug": "appflowy-ai",
+      "category": "all-in-one",
+      "description": "Open-source workspace/notion alternative with optional AI features.",
+      "url": "https://appflowy.io",
+      "pricing": "https://appflowy.io/pricing",
+      "free_status": "Open source",
+      "limits": "Free self-hosted version; AI features may need your own key.",
+      "best_for": "Docs + AI in one place"
+    },
+    {
+      "name": "StackBlitz",
+      "slug": "stackblitz",
+      "category": "all-in-one",
+      "description": "Browser-based full-stack development environment; the engine behind Bolt.new.",
+      "url": "https://stackblitz.com",
+      "pricing": "https://stackblitz.com/pricing",
+      "free_status": "Free tier",
+      "limits": "Free public projects; private projects and extra compute are paid.",
+      "best_for": "Browser coding environment"
+    },
+    {
+      "name": "CodeSandbox",
+      "slug": "codesandbox",
+      "category": "all-in-one",
+      "description": "Online IDE to build, run, and share web projects instantly.",
+      "url": "https://codesandbox.io",
+      "pricing": "https://codesandbox.io/pricing",
+      "free_status": "Free tier",
+      "limits": "Free public sandboxes; private templates and more resources are paid.",
+      "best_for": "Shareable coding sandboxes"
+    },
+    {
+      "name": "Glide",
+      "slug": "glide",
+      "category": "all-in-one",
+      "description": "Turn a spreadsheet into a web or mobile app with AI assistance.",
+      "url": "https://www.glideapps.com",
+      "pricing": "https://www.glideapps.com/pricing",
+      "free_status": "Free tier",
+      "limits": "Free plan has limits on apps, rows, and users.",
+      "best_for": "Spreadsheet-to-app"
+    },
+    {
+      "name": "Softr",
+      "slug": "softr",
+      "category": "all-in-one",
+      "description": "Build portals, directories, and apps from Airtable data using prompts and templates.",
+      "url": "https://www.softr.io",
+      "pricing": "https://www.softr.io/pricing",
+      "free_status": "Free tier",
+      "limits": "Free plan limits number of apps and records.",
+      "best_for": "Client portals and directories"
+    },
+    {
+      "name": "Draftbit",
+      "slug": "draftbit",
+      "category": "all-in-one",
+      "description": "Visual mobile app builder with AI assistance and React Native export.",
+      "url": "https://draftbit.com",
+      "pricing": "https://draftbit.com/pricing",
+      "free_status": "Free trial",
+      "limits": "Free trial; publishing requires a paid plan.",
+      "best_for": "Cross-platform mobile apps"
+    },
+    {
+      "name": "Adalo",
+      "slug": "adalo",
+      "category": "all-in-one",
+      "description": "No-code mobile and web app builder with AI features.",
+      "url": "https://www.adalo.com",
+      "pricing": "https://www.adalo.com/pricing",
+      "free_status": "Free tier",
+      "limits": "Free plan limits published apps and database records.",
+      "best_for": "Simple mobile apps"
+    },
+    {
+      "name": "Thunkable",
+      "slug": "thunkable",
+      "category": "all-in-one",
+      "description": "Drag-and-drop mobile app builder with AI assistance.",
+      "url": "https://thunkable.com",
+      "pricing": "https://thunkable.com/pricing",
+      "free_status": "Free tier",
+      "limits": "Free tier limits projects and builds.",
+      "best_for": "Learning mobile app logic"
+    },
+    {
+      "name": "AppInventor (MIT)",
+      "slug": "appinventor-mit",
+      "category": "all-in-one",
+      "description": "Free visual block-based Android app builder from MIT — ideal for absolute beginners.",
+      "url": "https://appinventor.mit.edu",
+      "pricing": "https://appinventor.mit.edu/pricing",
+      "free_status": "Free",
+      "limits": "Completely free for educational and personal use.",
+      "best_for": "Kids and first-time builders"
+    },
+    {
+      "name": "SAP Build Apps (AppGyver)",
+      "slug": "sap-build-apps-appgyver",
+      "category": "all-in-one",
+      "description": "Enterprise-grade no-code app builder with a free starter tier.",
+      "url": "https://build.sap.com",
+      "pricing": "https://build.sap.com/pricing",
+      "free_status": "Free starter",
+      "limits": "Free starter tier; advanced enterprise features require paid plans.",
+      "best_for": "Business no-code apps"
+    },
+    {
+      "name": "Cursor",
+      "slug": "cursor",
+      "category": "ai-editors",
+      "description": "AI-first VS Code-style editor with chat, inline edits, and agents that work across your codebase.",
+      "url": "https://www.cursor.com",
+      "pricing": "https://www.cursor.com/pricing",
+      "free_status": "Free tier",
+      "limits": "Free tier includes a limited number of fast requests; Pro unlocks more.",
+      "best_for": "Learning to code with AI help"
+    },
+    {
+      "name": "Windsurf",
+      "slug": "windsurf",
+      "category": "ai-editors",
+      "description": "AI editor with a multi-file 'Cascade' agent that can build features end to end.",
+      "url": "https://windsurf.com",
+      "pricing": "https://windsurf.com/pricing",
+      "free_status": "Free tier",
+      "limits": "Free tier with limited credits; paid plans increase usage.",
+      "best_for": "Multi-file AI editing"
+    },
+    {
+      "name": "Trae",
+      "slug": "trae",
+      "category": "ai-editors",
+      "description": "ByteDance's free AI IDE with a Builder mode that turns prompts into whole apps.",
+      "url": "https://www.trae.ai",
+      "pricing": "https://www.trae.ai/pricing",
+      "free_status": "Free",
+      "limits": "Generous free access with usage limits; check current quota in-app.",
+      "best_for": "Free Cursor alternative"
+    },
+    {
+      "name": "GitHub Copilot",
+      "slug": "github-copilot",
+      "category": "ai-editors",
+      "description": "Inline code suggestions plus chat inside VS Code, Visual Studio, and JetBrains IDEs.",
+      "url": "https://github.com/features/copilot",
+      "pricing": "https://github.com/features/copilot/pricing",
+      "free_status": "Free tier",
+      "limits": "Free tier gives a limited number of completions and chats per month.",
+      "best_for": "Inline suggestions while typing"
+    },
+    {
+      "name": "GitHub Copilot Workspace",
+      "slug": "github-copilot-workspace",
+      "category": "ai-editors",
+      "description": "Agentic workflow: describe an issue and get a plan plus a pull request.",
+      "url": "https://github.com/features/copilot",
+      "pricing": "https://github.com/features/copilot/pricing",
+      "free_status": "Limited / paid",
+      "limits": "Limited free access; generally requires Copilot or a paid plan.",
+      "best_for": "Turning issues into pull requests"
+    },
+    {
+      "name": "Gemini Code Assist",
+      "slug": "gemini-code-assist",
+      "category": "ai-editors",
+      "description": "Google's free AI coding assistant for VS Code and JetBrains.",
+      "url": "https://developers.google.com/gemini-code-assist",
+      "pricing": "https://developers.google.com/gemini-code-assist/pricing",
+      "free_status": "Free tier",
+      "limits": "Generous free tier for individuals with monthly request caps.",
+      "best_for": "Google-based AI coding help"
+    },
+    {
+      "name": "CodeGeeX",
+      "slug": "codegeex",
+      "category": "ai-editors",
+      "description": "Free AI coding assistant with VS Code and JetBrains extensions.",
+      "url": "https://codegeex.com",
+      "pricing": "https://codegeex.com/pricing",
+      "free_status": "Free",
+      "limits": "Free to use with registration; check current quota.",
+      "best_for": "Free completion and chat"
+    },
+    {
+      "name": "Tabnine",
+      "slug": "tabnine",
+      "category": "ai-editors",
+      "description": "AI code completion tool with a free basic plan.",
+      "url": "https://www.tabnine.com",
+      "pricing": "https://www.tabnine.com/pricing",
+      "free_status": "Free tier",
+      "limits": "Free basic plan; Pro adds more models and longer context.",
+      "best_for": "Simple code completion"
+    },
+    {
+      "name": "Amazon Q Developer",
+      "slug": "amazon-q-developer",
+      "category": "ai-editors",
+      "description": "AWS AI assistant for code suggestions, chat, and transformations inside IDEs.",
+      "url": "https://aws.amazon.com/q/developer",
+      "pricing": "https://aws.amazon.com/q/developer/pricing",
+      "free_status": "Free tier",
+      "limits": "Free tier includes a limited number of chats and transforms per month.",
+      "best_for": "AWS-related development"
+    },
+    {
+      "name": "Sourcegraph Cody",
+      "slug": "sourcegraph-cody",
+      "category": "ai-editors",
+      "description": "AI coding assistant grounded in your whole codebase for accurate answers.",
+      "url": "https://sourcegraph.com/cody",
+      "pricing": "https://sourcegraph.com/cody/pricing",
+      "free_status": "Free tier",
+      "limits": "Free tier with limited chat and completions.",
+      "best_for": "Understanding large codebases"
+    },
+    {
+      "name": "Tabby",
+      "slug": "tabby",
+      "category": "ai-editors",
+      "description": "Open-source, self-hosted AI coding assistant.",
+      "url": "https://tabby.tabbyml.com",
+      "pricing": "https://tabby.tabbyml.com/pricing",
+      "free_status": "Open source",
+      "limits": "Free self-hosted community edition; enterprise features are paid.",
+      "best_for": "Private, self-hosted completion"
+    },
+    {
+      "name": "Codeium",
+      "slug": "codeium",
+      "category": "ai-editors",
+      "description": "Free AI code completion and chat, now part of Windsurf.",
+      "url": "https://codeium.com",
+      "pricing": "https://codeium.com/pricing",
+      "free_status": "Free tier",
+      "limits": "Free tier for individuals; check current plan details.",
+      "best_for": "Free editor assistant"
+    },
+    {
+      "name": "Continue.dev",
+      "slug": "continue-dev",
+      "category": "ai-editors",
+      "description": "Open-source AI code assistant extension that lets you bring any model.",
+      "url": "https://continue.dev",
+      "pricing": "https://continue.dev/pricing",
+      "free_status": "Open source",
+      "limits": "Free open-source extension; model/API costs may apply.",
+      "best_for": "Bring-your-own-model coding"
+    },
+    {
+      "name": "CodeBuddy",
+      "slug": "codebuddy",
+      "category": "ai-editors",
+      "description": "Tencent's AI coding assistant with prompt-to-app features.",
+      "url": "https://www.codebuddy.ai",
+      "pricing": "https://www.codebuddy.ai/pricing",
+      "free_status": "Free tier",
+      "limits": "Free tier available; limits vary by region and plan.",
+      "best_for": "Chinese-language AI coding"
+    },
+    {
+      "name": "Comate",
+      "slug": "comate",
+      "category": "ai-editors",
+      "description": "Baidu's AI coding assistant for IDEs.",
+      "url": "https://comate.baidu.com",
+      "pricing": "https://comate.baidu.com/pricing",
+      "free_status": "Free tier",
+      "limits": "Free tier for individuals; advanced features paid.",
+      "best_for": "IDE assistance in Chinese"
+    },
+    {
+      "name": "Lingma",
+      "slug": "lingma",
+      "category": "ai-editors",
+      "description": "Alibaba's AI coding assistant with prompt-driven generation.",
+      "url": "https://lingma.aliyun.com",
+      "pricing": "https://lingma.aliyun.com/pricing",
+      "free_status": "Free tier",
+      "limits": "Free tier available with usage limits.",
+      "best_for": "Alibaba ecosystem development"
+    },
+    {
+      "name": "MarsCode / Doubao",
+      "slug": "marscode-doubao",
+      "category": "ai-editors",
+      "description": "ByteDance AI coding tools with completion and chat.",
+      "url": "https://www.marscode.com",
+      "pricing": "https://www.marscode.com/pricing",
+      "free_status": "Free tier",
+      "limits": "Free access with limits; check official site.",
+      "best_for": "Free AI IDE features"
+    },
+    {
+      "name": "CodeFuse",
+      "slug": "codefuse",
+      "category": "ai-editors",
+      "description": "Ant Group's AI coding assistant with an open-source model.",
+      "url": "https://codefuse.ai",
+      "pricing": "https://codefuse.ai/pricing",
+      "free_status": "Open source",
+      "limits": "Open-source model available for free use.",
+      "best_for": "Research / self-hosted coding"
+    },
+    {
+      "name": "Claude Code",
+      "slug": "claude-code",
+      "category": "cli-agents",
+      "description": "Agentic terminal tool that can read, edit, and run code across an entire project from a task description.",
+      "url": "https://claude.ai/code",
+      "pricing": "https://claude.ai/code/pricing",
+      "free_status": "Paid",
+      "limits": "Requires a Claude Pro/Max plan or API billing — listed for reference, not free.",
+      "best_for": "Serious agentic coding",
+      "install_override": [
+        "Install Node.js 18+ if not already present.",
+        "Run `npm install -g @anthropic-ai/claude-code`",
+        "`cd` into your project folder.",
+        "Run `claude` and sign in with your paid Claude account.",
+        "Describe a task in plain English and review each change before accepting."
+      ]
+    },
+    {
+      "name": "OpenAI Codex CLI",
+      "slug": "openai-codex-cli",
+      "category": "cli-agents",
+      "description": "Open-source terminal coding agent from OpenAI.",
+      "url": "https://github.com/openai/codex",
+      "pricing": "https://github.com/openai/codex/pricing",
+      "free_status": "Paid (API)",
+      "limits": "Requires an OpenAI API key / paid plan — reference only.",
+      "best_for": "OpenAI-powered CLI coding",
+      "install_override": [
+        "Install Node.js 22+ or Rust, depending on install method.",
+        "Run `npm install -g @openai/codex`",
+        "Set your `OPENAI_API_KEY` environment variable.",
+        "`cd` into your project and run `codex`.",
+        "Describe your task and review the proposed changes."
+      ]
+    },
+    {
+      "name": "Gemini CLI",
+      "slug": "gemini-cli",
+      "category": "cli-agents",
+      "description": "Google's free open-source terminal AI agent with generous free access.",
+      "url": "https://github.com/google-gemini/gemini-cli",
+      "pricing": "https://github.com/google-gemini/gemini-cli/pricing",
+      "free_status": "Free tier",
+      "limits": "Free with a Google account and daily request limits; paid plans raise limits.",
+      "best_for": "Free terminal agent",
+      "install_override": [
+        "Install Node.js 18+.",
+        "Run `npm install -g @google/gemini-cli`",
+        "Run `gemini` and sign in with your Google account (free).",
+        "Open a project folder and describe what you want to build or change."
+      ]
+    },
+    {
+      "name": "Qwen Code",
+      "slug": "qwen-code",
+      "category": "cli-agents",
+      "description": "Open-source terminal coding agent from Alibaba, based on Qwen models.",
+      "url": "https://github.com/QwenLM/qwen-code",
+      "pricing": "https://github.com/QwenLM/qwen-code/pricing",
+      "free_status": "Free tier",
+      "limits": "Free with model quota limits; bring-your-own-key options available.",
+      "best_for": "Free open agent",
+      "install_override": [
+        "Install Node.js 18+.",
+        "Run `npm install -g @qwen-code/qwen-code`",
+        "Authenticate using the free Qwen model service or your own key.",
+        "`cd` into your project and run `qwen`."
+      ]
+    },
+    {
+      "name": "Cline",
+      "slug": "cline",
+      "category": "cli-agents",
+      "description": "Open-source VS Code agent that creates/edits files, runs commands, and can use free models.",
+      "url": "https://github.com/cline/cline",
+      "pricing": "https://github.com/cline/cline/pricing",
+      "free_status": "Open source",
+      "limits": "Free extension; model/API usage may cost — free model providers supported.",
+      "best_for": "Agent inside VS Code",
+      "install_override": [
+        "Open VS Code and go to Extensions (Ctrl+Shift+X).",
+        "Search for **Cline** and install it.",
+        "Open Cline and choose a model provider (including free options).",
+        "Open a project folder, describe your task, and approve each step."
+      ]
+    },
+    {
+      "name": "Roo Code",
+      "slug": "roo-code",
+      "category": "cli-agents",
+      "description": "Open-source fork of Cline with customizable agent modes.",
+      "url": "https://roocode.com",
+      "pricing": "https://roocode.com/pricing",
+      "free_status": "Open source",
+      "limits": "Free extension; model/API costs depend on your provider.",
+      "best_for": "Customizable coding modes",
+      "install_override": [
+        "In VS Code, open Extensions and install **Roo Code**.",
+        "Choose a model provider (free options available).",
+        "Select a mode (Code, Architect, Ask) and describe your task.",
+        "Review file edits and terminal commands before approving."
+      ]
+    },
+    {
+      "name": "Kilo Code",
+      "slug": "kilo-code",
+      "category": "cli-agents",
+      "description": "Open-source VS Code coding agent with free-model support.",
+      "url": "https://kilo.ai",
+      "pricing": "https://kilo.ai/pricing",
+      "free_status": "Open source",
+      "limits": "Free tier with free models; paid plans add more usage.",
+      "best_for": "Lightweight VS Code agent",
+      "install_override": [
+        "Install the **Kilo Code** extension from the VS Code marketplace.",
+        "Sign in or connect a free model provider.",
+        "Open a project folder and describe what you need."
+      ]
+    },
+    {
+      "name": "Goose",
+      "slug": "goose",
+      "category": "cli-agents",
+      "description": "Open-source general AI agent by Block that works in the terminal and IDEs.",
+      "url": "https://block.github.io/goose",
+      "pricing": "https://block.github.io/goose/pricing",
+      "free_status": "Open source",
+      "limits": "Free software; bring your own model key (free providers supported).",
+      "best_for": "General-purpose local agent",
+      "install_override": [
+        "Download the installer for your OS from the official site.",
+        "Run the installer and start Goose in your terminal with `goose`.",
+        "Configure a model provider (local or free tier).",
+        "Describe a task and let it use tools on your project."
+      ]
+    },
+    {
+      "name": "OpenHands",
+      "slug": "openhands",
+      "category": "cli-agents",
+      "description": "Open-source AI software engineer that can modify repos and run code.",
+      "url": "https://github.com/All-Hands-AI/OpenHands",
+      "pricing": "https://github.com/All-Hands-AI/OpenHands/pricing",
+      "free_status": "Open source",
+      "limits": "Free self-hosted; cloud free tier has limited usage.",
+      "best_for": "Automated software tasks",
+      "install_override": [
+        "Install Docker and Docker Compose.",
+        "Clone the repo: `git clone https://github.com/All-Hands-AI/OpenHands.git`",
+        "`cd OpenHands && docker compose up`",
+        "Open the local web UI, add a model key, and describe your task."
+      ]
+    },
+    {
+      "name": "Sweep AI",
+      "slug": "sweep-ai",
+      "category": "cli-agents",
+      "description": "AI agent that converts GitHub issue descriptions into code changes.",
+      "url": "https://sweep.dev",
+      "pricing": "https://sweep.dev/pricing",
+      "free_status": "Free tier",
+      "limits": "Free tier for open-source / limited usage; paid plans for private repos.",
+      "best_for": "Issue-to-PR automation",
+      "install_override": [
+        "Install the Sweep GitHub App from the GitHub Marketplace.",
+        "Grant access to a repository.",
+        "Open an issue describing the change you want.",
+        "Sweep proposes a pull request — review before merging."
+      ]
+    },
+    {
+      "name": "Factory AI (Droids)",
+      "slug": "factory-ai-droids",
+      "category": "cli-agents",
+      "description": "AI coding agents ('Droids') for terminal and IDE workflows.",
+      "url": "https://factory.ai",
+      "pricing": "https://factory.ai/pricing",
+      "free_status": "Paid",
+      "limits": "Primarily paid — listed for reference only.",
+      "best_for": "Professional agent workflows",
+      "install_override": [
+        "Sign up on the official site and download the Droid CLI.",
+        "Authenticate with your Factory account.",
+        "`cd` into your project and run `droid`.",
+        "Describe your task in plain English."
+      ]
+    },
+    {
+      "name": "Devika",
+      "slug": "devika",
+      "category": "cli-agents",
+      "description": "Open-source AI software engineer you can run locally.",
+      "url": "https://github.com/stitionai/devika",
+      "pricing": "https://github.com/stitionai/devika/pricing",
+      "free_status": "Open source",
+      "limits": "Completely free and open source; bring your own model/API key.",
+      "best_for": "Local experimentation",
+      "install_override": [
+        "Clone the repo: `git clone https://github.com/stitionai/devika.git`",
+        "`cd devika && pip install -r requirements.txt`",
+        "Configure a model in the settings UI.",
+        "Run the app and describe the software you want it to build."
+      ]
+    },
+    {
+      "name": "Aider",
+      "slug": "aider",
+      "category": "cli-agents",
+      "description": "Open-source terminal pair programmer: describe changes and it edits your code files directly with git commits.",
+      "url": "https://aider.chat",
+      "pricing": "https://aider.chat/pricing",
+      "free_status": "Open source",
+      "limits": "Free software; works with free models or your own API key.",
+      "best_for": "Git-friendly AI pair programming",
+      "install_override": [
+        "Install Python 3.9+.",
+        "Run `python -m pip install aider-chat`",
+        "`cd` into a git repository.",
+        "Run `aider --model <your-model>` (see docs for free model options).",
+        "Describe a change; Aider edits files and commits them."
+      ]
+    },
+    {
+      "name": "ShellGPT",
+      "slug": "shellgpt",
+      "category": "cli-agents",
+      "description": "Open-source CLI tool that generates shell commands and code from natural-language prompts.",
+      "url": "https://github.com/mobilenextweb/shell_gpt",
+      "pricing": "https://github.com/mobilenextweb/shell_gpt/pricing",
+      "free_status": "Open source",
+      "limits": "Free software; model API usage may apply (local models supported).",
+      "best_for": "Command-line helpers",
+      "install_override": [
+        "Run `pip install shell-gpt`",
+        "Set up your model provider or a local endpoint.",
+        "Ask things like: `sgpt \"list all files larger than 100MB\"`",
+        "Review the suggested command before pressing Enter."
+      ]
+    },
+    {
+      "name": "ChatGPT",
+      "slug": "chatgpt",
+      "category": "ai-chat",
+      "description": "General AI chatbot that writes code, explains errors, and walks beginners through problems.",
+      "url": "https://chatgpt.com",
+      "pricing": "https://chatgpt.com/pricing",
+      "free_status": "Free tier",
+      "limits": "Free tier has message/model limits; paid Plus unlocks more capable models.",
+      "best_for": "Learning and debugging"
+    },
+    {
+      "name": "Claude",
+      "slug": "claude",
+      "category": "ai-chat",
+      "description": "AI assistant known for careful explanations and strong reasoning about code.",
+      "url": "https://claude.ai",
+      "pricing": "https://claude.ai/pricing",
+      "free_status": "Free tier",
+      "limits": "Free tier has daily message limits; paid plans increase usage.",
+      "best_for": "Understanding complex code"
+    },
+    {
+      "name": "Gemini",
+      "slug": "gemini",
+      "category": "ai-chat",
+      "description": "Google's multimodal AI chat with quick code generation.",
+      "url": "https://gemini.google.com",
+      "pricing": "https://gemini.google.com/pricing",
+      "free_status": "Free tier",
+      "limits": "Free tier available with limits; Advanced is paid.",
+      "best_for": "Quick code questions"
+    },
+    {
+      "name": "DeepSeek",
+      "slug": "deepseek",
+      "category": "ai-chat",
+      "description": "Free chat with strong coding performance, especially for generating and refactoring code.",
+      "url": "https://chat.deepseek.com",
+      "pricing": "https://chat.deepseek.com/pricing",
+      "free_status": "Free",
+      "limits": "Free chat with reasonable usage limits; API is separately billed.",
+      "best_for": "Generating code for free"
+    },
+    {
+      "name": "Meta AI",
+      "slug": "meta-ai",
+      "category": "ai-chat",
+      "description": "Meta's free assistant for simple code generation and answers.",
+      "url": "https://www.meta.ai",
+      "pricing": "https://www.meta.ai/pricing",
+      "free_status": "Free",
+      "limits": "Free to use; advanced features may require login.",
+      "best_for": "Simple scripts"
+    },
+    {
+      "name": "Le Chat",
+      "slug": "le-chat",
+      "category": "ai-chat",
+      "description": "Mistral's AI chat with code generation capabilities.",
+      "url": "https://chat.mistral.ai",
+      "pricing": "https://chat.mistral.ai/pricing",
+      "free_status": "Free tier",
+      "limits": "Free tier with usage limits; paid plans for heavier use.",
+      "best_for": "European model option"
+    },
+    {
+      "name": "Perplexity",
+      "slug": "perplexity",
+      "category": "ai-chat",
+      "description": "AI search engine that finds code snippets with sources and citations.",
+      "url": "https://www.perplexity.ai",
+      "pricing": "https://www.perplexity.ai/pricing",
+      "free_status": "Free tier",
+      "limits": "Free tier has limited Pro searches per day.",
+      "best_for": "Researching code with sources"
+    },
+    {
+      "name": "Microsoft Copilot",
+      "slug": "microsoft-copilot",
+      "category": "ai-chat",
+      "description": "Free AI chat integrated with Windows, Edge, and Microsoft 365.",
+      "url": "https://copilot.microsoft.com",
+      "pricing": "https://copilot.microsoft.com/pricing",
+      "free_status": "Free tier",
+      "limits": "Free tier available; paid Copilot Pro adds more features.",
+      "best_for": "Windows users"
+    },
+    {
+      "name": "You.com",
+      "slug": "you-com",
+      "category": "ai-chat",
+      "description": "AI chat combined with web search and code generation.",
+      "url": "https://you.com",
+      "pricing": "https://you.com/pricing",
+      "free_status": "Free tier",
+      "limits": "Free tier with limits; paid plans available.",
+      "best_for": "Search + code"
+    },
+    {
+      "name": "Poe",
+      "slug": "poe",
+      "category": "ai-chat",
+      "description": "Access many different AI bots from one interface.",
+      "url": "https://poe.com",
+      "pricing": "https://poe.com/pricing",
+      "free_status": "Free tier",
+      "limits": "Free daily points; heavy usage requires subscription.",
+      "best_for": "Trying multiple AIs"
+    },
+    {
+      "name": "HuggingFace Chat",
+      "slug": "huggingface-chat",
+      "category": "ai-chat",
+      "description": "Chat with a wide range of open models hosted on Hugging Face.",
+      "url": "https://huggingface.co/chat",
+      "pricing": "https://huggingface.co/chat/pricing",
+      "free_status": "Free tier",
+      "limits": "Free with rate limits; Pro unlocks more models and speed.",
+      "best_for": "Experimenting with open models"
+    },
+    {
+      "name": "Phind",
+      "slug": "phind",
+      "category": "ai-chat",
+      "description": "Developer-focused AI search and chat for technical questions.",
+      "url": "https://www.phind.com",
+      "pricing": "https://www.phind.com/pricing",
+      "free_status": "Free tier",
+      "limits": "Free tier with limited queries; Pro gives more.",
+      "best_for": "Developer Q&A"
+    },
+    {
+      "name": "v0",
+      "slug": "v0",
+      "category": "ui-website",
+      "description": "Vercel's UI generator: describe a screen and get clean React + Tailwind code.",
+      "url": "https://v0.dev",
+      "pricing": "https://v0.dev/pricing",
+      "free_status": "Free tier",
+      "limits": "Free tier has limited generations/credits; paid plans add more.",
+      "best_for": "Generating React components"
+    },
+    {
+      "name": "Framer AI",
+      "slug": "framer-ai",
+      "category": "ui-website",
+      "description": "Generate a designed website from a prompt and edit it visually.",
+      "url": "https://www.framer.com/ai",
+      "pricing": "https://www.framer.com/ai/pricing",
+      "free_status": "Free tier",
+      "limits": "Free tier can publish with a Framer subdomain; custom domains/paid features cost extra.",
+      "best_for": "Beautiful marketing sites"
+    },
+    {
+      "name": "Uizard",
+      "slug": "uizard",
+      "category": "ui-website",
+      "description": "Describe an app screen and get an editable mockup/design.",
+      "url": "https://uizard.io",
+      "pricing": "https://uizard.io/pricing",
+      "free_status": "Free tier",
+      "limits": "Free plan limits projects and exports; paid plans unlock more.",
+      "best_for": "App mockups without design skills"
+    },
+    {
+      "name": "Anima",
+      "slug": "anima",
+      "category": "ui-website",
+      "description": "Convert prompts or Figma designs into React/HTML code.",
+      "url": "https://www.animaapp.com",
+      "pricing": "https://www.animaapp.com/pricing",
+      "free_status": "Free tier",
+      "limits": "Free tier has limited exports; paid plans for full code access.",
+      "best_for": "Figma-to-code"
+    },
+    {
+      "name": "TeleportHQ",
+      "slug": "teleporthq",
+      "category": "ui-website",
+      "description": "Turn prompts or designs into clean front-end code.",
+      "url": "https://teleporthq.io",
+      "pricing": "https://teleporthq.io/pricing",
+      "free_status": "Free tier",
+      "limits": "Free plan available; paid plans add private projects and exports.",
+      "best_for": "Front-end code generation"
+    },
+    {
+      "name": "Galileo AI",
+      "slug": "galileo-ai",
+      "category": "ui-website",
+      "description": "Text → high-fidelity UI designs for web and mobile.",
+      "url": "https://www.galileo.ai",
+      "pricing": "https://www.galileo.ai/pricing",
+      "free_status": "Free / varies",
+      "limits": "Access and free limits vary; check the official site.",
+      "best_for": "High-fidelity UI concepts"
+    },
+    {
+      "name": "Banani",
+      "slug": "banani",
+      "category": "ui-website",
+      "description": "Prompt → website mockups and screens instantly.",
+      "url": "https://banani.co",
+      "pricing": "https://banani.co/pricing",
+      "free_status": "Free tier",
+      "limits": "Free tier with limited generations; paid plans for more.",
+      "best_for": "Fast visual mockups"
+    },
+    {
+      "name": "Pinegrow AI",
+      "slug": "pinegrow-ai",
+      "category": "ui-website",
+      "description": "Visual website builder with AI-assisted page generation.",
+      "url": "https://pinegrow.com",
+      "pricing": "https://pinegrow.com/pricing",
+      "free_status": "Free trial",
+      "limits": "Free trial; a license is needed to keep using it.",
+      "best_for": "Visual HTML/CSS editing"
+    },
+    {
+      "name": "Relume",
+      "slug": "relume",
+      "category": "ui-website",
+      "description": "Prompt → AI sitemap and wireframes for Webflow and Figma.",
+      "url": "https://www.relume.io",
+      "pricing": "https://www.relume.io/pricing",
+      "free_status": "Free tier",
+      "limits": "Free tier has limited generations; paid plans unlock full library.",
+      "best_for": "Webflow site planning"
+    },
+    {
+      "name": "Wix AI Website Builder",
+      "slug": "wix-ai-website-builder",
+      "category": "ui-website",
+      "description": "Answer a few prompts and get a complete website with AI-written content.",
+      "url": "https://www.wix.com/ai",
+      "pricing": "https://www.wix.com/ai/pricing",
+      "free_status": "Free tier",
+      "limits": "Free plan shows Wix ads and uses a Wix subdomain.",
+      "best_for": "Small business websites"
+    },
+    {
+      "name": "Squarespace AI",
+      "slug": "squarespace-ai",
+      "category": "ui-website",
+      "description": "AI-assisted website building and content tools.",
+      "url": "https://www.squarespace.com",
+      "pricing": "https://www.squarespace.com/pricing",
+      "free_status": "Free trial",
+      "limits": "Free trial only; publishing requires a paid plan.",
+      "best_for": "Portfolios and shops"
+    },
+    {
+      "name": "Webflow AI",
+      "slug": "webflow-ai",
+      "category": "ui-website",
+      "description": "Generate site sections, copy, and images inside Webflow.",
+      "url": "https://webflow.com/ai",
+      "pricing": "https://webflow.com/ai/pricing",
+      "free_status": "Free tier",
+      "limits": "Free starter plan for learning; publishing needs a paid site plan.",
+      "best_for": "Designer-friendly sites"
+    },
+    {
+      "name": "10Web AI Builder",
+      "slug": "10web-ai-builder",
+      "category": "ui-website",
+      "description": "AI website builder that generates WordPress sites.",
+      "url": "https://10web.io",
+      "pricing": "https://10web.io/pricing",
+      "free_status": "Free trial",
+      "limits": "Free trial; hosting plans are paid.",
+      "best_for": "WordPress sites"
+    },
+    {
+      "name": "Hostinger AI Builder",
+      "slug": "hostinger-ai-builder",
+      "category": "ui-website",
+      "description": "Prompt-based website creation tied to Hostinger hosting.",
+      "url": "https://www.hostinger.com/website-builder",
+      "pricing": "https://www.hostinger.com/website-builder/pricing",
+      "free_status": "Paid bundle",
+      "limits": "Builder is bundled with hosting; check for free trial.",
+      "best_for": "Hosting + site together"
+    },
+    {
+      "name": "Duda AI",
+      "slug": "duda-ai",
+      "category": "ui-website",
+      "description": "AI content and site-building assistance within Duda.",
+      "url": "https://www.duda.co",
+      "pricing": "https://www.duda.co/pricing",
+      "free_status": "Free trial",
+      "limits": "Free trial; publishing requires a paid plan.",
+      "best_for": "Agency website builds"
+    },
+    {
+      "name": "Zyro",
+      "slug": "zyro",
+      "category": "ui-website",
+      "description": "Simple AI website builder with a free plan.",
+      "url": "https://zyro.com",
+      "pricing": "https://zyro.com/pricing",
+      "free_status": "Free tier",
+      "limits": "Free plan with Zyro branding; paid plans remove it.",
+      "best_for": "Very simple sites"
+    },
+    {
+      "name": "Jimdo AI",
+      "slug": "jimdo-ai",
+      "category": "ui-website",
+      "description": "AI-assisted website builder for small sites and shops.",
+      "url": "https://www.jimdo.com",
+      "pricing": "https://www.jimdo.com/pricing",
+      "free_status": "Free tier",
+      "limits": "Free plan with ads/Jimdo subdomain; paid plans unlock more.",
+      "best_for": "Personal sites"
+    },
+    {
+      "name": "Canva Magic Studio",
+      "slug": "canva-magic-studio",
+      "category": "ui-website",
+      "description": "AI design suite for graphics, presentations, and social content.",
+      "url": "https://www.canva.com/magic",
+      "pricing": "https://www.canva.com/magic/pricing",
+      "free_status": "Free tier",
+      "limits": "Generous free tier; Pro unlocks more AI credits and assets.",
+      "best_for": "App visuals and marketing"
+    },
+    {
+      "name": "Adobe Firefly",
+      "slug": "adobe-firefly",
+      "category": "ui-website",
+      "description": " generative AI for images and design assets inside Adobe apps.",
+      "url": "https://www.adobe.com/firefly",
+      "pricing": "https://www.adobe.com/firefly/pricing",
+      "free_status": "Free credits",
+      "limits": "Free monthly generative credits; more with Creative Cloud.",
+      "best_for": "Quality image assets"
+    },
+    {
+      "name": "Figma AI",
+      "slug": "figma-ai",
+      "category": "ui-website",
+      "description": "AI features for UI design, content generation, and brainstorming.",
+      "url": "https://www.figma.com/ai",
+      "pricing": "https://www.figma.com/ai/pricing",
+      "free_status": "Free tier",
+      "limits": "Free tier includes limited AI credits; paid plans add more.",
+      "best_for": "Designers using Figma"
+    },
+    {
+      "name": "Whimsical AI",
+      "slug": "whimsical-ai",
+      "category": "ui-website",
+      "description": "AI-assisted flowcharts, wireframes, and mind maps.",
+      "url": "https://whimsical.com",
+      "pricing": "https://whimsical.com/pricing",
+      "free_status": "Free tier",
+      "limits": "Free plan with limited AI generations.",
+      "best_for": "Flowcharts and wireframes"
+    },
+    {
+      "name": "Miro AI",
+      "slug": "miro-ai",
+      "category": "ui-website",
+      "description": "AI features for whiteboards, diagrams, and sticky notes.",
+      "url": "https://miro.com/ai",
+      "pricing": "https://miro.com/ai/pricing",
+      "free_status": "Free tier",
+      "limits": "Free plan has limited AI credits.",
+      "best_for": "Brainstorming visually"
+    },
+    {
+      "name": "Mural AI",
+      "slug": "mural-ai",
+      "category": "ui-website",
+      "description": "AI-assisted brainstorming and diagramming for teams.",
+      "url": "https://www.mural.co",
+      "pricing": "https://www.mural.co/pricing",
+      "free_status": "Free tier",
+      "limits": "Free tier with limited AI usage.",
+      "best_for": "Team workshops"
+    },
+    {
+      "name": "Spline AI",
+      "slug": "spline-ai",
+      "category": "ui-website",
+      "description": "Prompt/design → 3D scenes and models in the browser.",
+      "url": "https://spline.design",
+      "pricing": "https://spline.design/pricing",
+      "free_status": "Free tier",
+      "limits": "Free tier with limited AI generations; paid plans for more.",
+      "best_for": "3D web scenes"
+    },
+    {
+      "name": "Leonardo AI",
+      "slug": "leonardo-ai",
+      "category": "ui-website",
+      "description": "AI image generation for game and app assets.",
+      "url": "https://leonardo.ai",
+      "pricing": "https://leonardo.ai/pricing",
+      "free_status": "Free credits",
+      "limits": "Daily free token allowance; paid plans add more.",
+      "best_for": "Stylized app/game art"
+    },
+    {
+      "name": "Ideogram",
+      "slug": "ideogram",
+      "category": "ui-website",
+      "description": "AI image generator especially good at text inside images.",
+      "url": "https://ideogram.ai",
+      "pricing": "https://ideogram.ai/pricing",
+      "free_status": "Free tier",
+      "limits": "Free tier with daily credits; paid plans for more and commercial use.",
+      "best_for": "Images with readable text"
+    },
+    {
+      "name": "Recraft",
+      "slug": "recraft",
+      "category": "ui-website",
+      "description": "AI vector and image generation for design assets and icons.",
+      "url": "https://www.recraft.ai",
+      "pricing": "https://www.recraft.ai/pricing",
+      "free_status": "Free tier",
+      "limits": "Free tier with limited generations; paid plans unlock more.",
+      "best_for": "Icons and vectors"
+    },
+    {
+      "name": "Bubble",
+      "slug": "bubble",
+      "category": "no-code",
+      "description": "Visual no-code web app builder with AI features and plugins.",
+      "url": "https://bubble.io",
+      "pricing": "https://bubble.io/pricing",
+      "free_status": "Free tier",
+      "limits": "Free plan for learning/prototyping; publishing and capacity are paid.",
+      "best_for": "Full no-code web apps"
+    },
+    {
+      "name": "FlutterFlow",
+      "slug": "flutterflow",
+      "category": "no-code",
+      "description": "Prompt/design → Flutter mobile app code with a visual editor.",
+      "url": "https://www.flutterflow.io",
+      "pricing": "https://www.flutterflow.io/pricing",
+      "free_status": "Free tier",
+      "limits": "Free plan for learning; exporting code and publishing require paid.",
+      "best_for": "Cross-platform apps"
+    },
+    {
+      "name": "AppSheet",
+      "slug": "appsheet",
+      "category": "no-code",
+      "description": "Google's no-code app builder from spreadsheets and databases.",
+      "url": "https://www.appsheet.com",
+      "pricing": "https://www.appsheet.com/pricing",
+      "free_status": "Free tier",
+      "limits": "Free tier for basic use with limits on users and features.",
+      "best_for": "Internal data apps"
+    },
+    {
+      "name": "Airtable AI",
+      "slug": "airtable-ai",
+      "category": "no-code",
+      "description": "Database/app builder with AI fields and automation.",
+      "url": "https://www.airtable.com/ai",
+      "pricing": "https://www.airtable.com/ai/pricing",
+      "free_status": "Free tier",
+      "limits": "Free plan has record/base limits; AI usage may be metered.",
+      "best_for": "Data-driven apps"
+    },
+    {
+      "name": "Baserow AI",
+      "slug": "baserow-ai",
+      "category": "no-code",
+      "description": "Open-source Airtable alternative with AI features.",
+      "url": "https://baserow.io",
+      "pricing": "https://baserow.io/pricing",
+      "free_status": "Open source",
+      "limits": "Free self-hosted edition; hosted plans have usage limits.",
+      "best_for": "Private no-code database"
+    },
+    {
+      "name": "Notion AI",
+      "slug": "notion-ai",
+      "category": "no-code",
+      "description": "AI inside Notion for writing, summaries, and simple databases.",
+      "url": "https://www.notion.com/product/ai",
+      "pricing": "https://www.notion.com/product/ai/pricing",
+      "free_status": "Free trial",
+      "limits": "Limited free trial; AI add-on is paid afterwards.",
+      "best_for": "Docs and lightweight apps"
+    },
+    {
+      "name": "Coda AI",
+      "slug": "coda-ai",
+      "category": "no-code",
+      "description": "Docs that work like apps, with AI assistance.",
+      "url": "https://coda.io",
+      "pricing": "https://coda.io/pricing",
+      "free_status": "Free tier",
+      "limits": "Free tier includes limited AI credits; paid plans add more.",
+      "best_for": "Doc-app hybrids"
+    },
+    {
+      "name": "ClickUp AI / Brain",
+      "slug": "clickup-ai-brain",
+      "category": "no-code",
+      "description": "AI for tasks, docs, and lightweight apps inside ClickUp.",
+      "url": "https://clickup.com/ai",
+      "pricing": "https://clickup.com/ai/pricing",
+      "free_status": "Free tier",
+      "limits": "Free plan has limited AI usage; paid Brain add-on unlocks more.",
+      "best_for": "Project management + AI"
+    },
+    {
+      "name": "Monday.com AI",
+      "slug": "monday-com-ai",
+      "category": "no-code",
+      "description": "Work OS with AI blocks and app-building features.",
+      "url": "https://monday.com",
+      "pricing": "https://monday.com/pricing",
+      "free_status": "Free tier",
+      "limits": "Free plan for up to a few seats; AI credits are limited.",
+      "best_for": "Team workflow apps"
+    },
+    {
+      "name": "NocoDB",
+      "slug": "nocodb",
+      "category": "no-code",
+      "description": "Open-source Airtable alternative that turns databases into spreadsheets.",
+      "url": "https://www.nocodb.com",
+      "pricing": "https://www.nocodb.com/pricing",
+      "free_status": "Open source",
+      "limits": "Free and open source, including self-hosting.",
+      "best_for": "Self-hosted database UI"
+    },
+    {
+      "name": "Appsmith",
+      "slug": "appsmith",
+      "category": "no-code",
+      "description": "Open-source platform for building internal tools with AI assistance.",
+      "url": "https://www.appsmith.com",
+      "pricing": "https://www.appsmith.com/pricing",
+      "free_status": "Open source",
+      "limits": "Free community edition; cloud and enterprise features are paid.",
+      "best_for": "Internal dashboards"
+    },
+    {
+      "name": "Retool",
+      "slug": "retool",
+      "category": "no-code",
+      "description": "Build internal tools and admin panels with AI help.",
+      "url": "https://retool.com",
+      "pricing": "https://retool.com/pricing",
+      "free_status": "Free tier",
+      "limits": "Free tier for small teams; advanced features and users are paid.",
+      "best_for": "Internal tools"
+    },
+    {
+      "name": "ToolJet",
+      "slug": "tooljet",
+      "category": "no-code",
+      "description": "Open-source low-code builder with AI-assisted app creation.",
+      "url": "https://www.tooljet.com",
+      "pricing": "https://www.tooljet.com/pricing",
+      "free_status": "Open source",
+      "limits": "Free open-source edition; paid cloud plans for more.",
+      "best_for": "Dashboards and tools"
+    },
+    {
+      "name": "Budibase",
+      "slug": "budibase",
+      "category": "no-code",
+      "description": "Open-source low-code platform for internal apps.",
+      "url": "https://budibase.com",
+      "pricing": "https://budibase.com/pricing",
+      "free_status": "Open source",
+      "limits": "Free self-hosted edition; cloud plans are paid.",
+      "best_for": "Self-hosted internal tools"
+    },
+    {
+      "name": "Lowcoder",
+      "slug": "lowcoder",
+      "category": "no-code",
+      "description": "Open-source low-code app builder with AI features.",
+      "url": "https://www.lowcoder.cloud",
+      "pricing": "https://www.lowcoder.cloud/pricing",
+      "free_status": "Open source",
+      "limits": "Free open-source community edition.",
+      "best_for": "Open-source app building"
+    },
+    {
+      "name": "Rows",
+      "slug": "rows",
+      "category": "no-code",
+      "description": "Spreadsheet that can build simple AI-powered apps and automations.",
+      "url": "https://rows.com",
+      "pricing": "https://rows.com/pricing",
+      "free_status": "Free tier",
+      "limits": "Free tier with limits; paid plans add more AI and rows.",
+      "best_for": "Spreadsheet apps"
+    },
+    {
+      "name": "Smartsheet",
+      "slug": "smartsheet",
+      "category": "no-code",
+      "description": "Work management platform with AI-assisted app building.",
+      "url": "https://www.smartsheet.com",
+      "pricing": "https://www.smartsheet.com/pricing",
+      "free_status": "Free trial",
+      "limits": "Free trial; full use requires a paid plan.",
+      "best_for": "Enterprise work apps"
+    },
+    {
+      "name": "SmartSuite",
+      "slug": "smartsuite",
+      "category": "no-code",
+      "description": "No-code work management with AI features.",
+      "url": "https://www.smartsuite.com",
+      "pricing": "https://www.smartsuite.com/pricing",
+      "free_status": "Free tier",
+      "limits": "Free plan with limited apps and AI usage.",
+      "best_for": "Team databases"
+    },
+    {
+      "name": "n8n",
+      "slug": "n8n",
+      "category": "automation",
+      "description": "Open-source workflow automation; describe flows in plain language or use the visual builder.",
+      "url": "https://n8n.io",
+      "pricing": "https://n8n.io/pricing",
+      "free_status": "Open source",
+      "limits": "Free self-hosted forever; cloud free trial, paid plans for more executions.",
+      "best_for": "Privacy-friendly automation"
+    },
+    {
+      "name": "Make",
+      "slug": "make",
+      "category": "automation",
+      "description": "Visual automation builder with AI-assisted setup.",
+      "url": "https://www.make.com",
+      "pricing": "https://www.make.com/pricing",
+      "free_status": "Free tier",
+      "limits": "Free plan with limited operations per month.",
+      "best_for": "Connecting many apps"
+    },
+    {
+      "name": "Zapier AI",
+      "slug": "zapier-ai",
+      "category": "automation",
+      "description": "Build automations with natural-language instructions.",
+      "url": "https://zapier.com/ai",
+      "pricing": "https://zapier.com/ai/pricing",
+      "free_status": "Free tier",
+      "limits": "Free plan has limited tasks and two-step Zaps.",
+      "best_for": "Beginner automations"
+    },
+    {
+      "name": "Pipedream",
+      "slug": "pipedream",
+      "category": "automation",
+      "description": "Developer-friendly automation with code steps and AI helpers.",
+      "url": "https://pipedream.com",
+      "pricing": "https://pipedream.com/pricing",
+      "free_status": "Free tier",
+      "limits": "Free tier with monthly execution limits.",
+      "best_for": "Code + automation"
+    },
+    {
+      "name": "Activepieces",
+      "slug": "activepieces",
+      "category": "automation",
+      "description": "Open-source no-code automation with AI pieces.",
+      "url": "https://www.activepieces.com",
+      "pricing": "https://www.activepieces.com/pricing",
+      "free_status": "Open source",
+      "limits": "Free self-hosted community edition.",
+      "best_for": "Free Zapier alternative"
+    },
+    {
+      "name": "Automatisch",
+      "slug": "automatisch",
+      "category": "automation",
+      "description": "Open-source Zapier alternative you can self-host.",
+      "url": "https://automatisch.io",
+      "pricing": "https://automatisch.io/pricing",
+      "free_status": "Open source",
+      "limits": "Free self-hosted edition.",
+      "best_for": "Simple self-hosted automation"
+    },
+    {
+      "name": "Tray.ai",
+      "slug": "tray-ai",
+      "category": "automation",
+      "description": "AI + integration automation platform (Merlin AI assistant).",
+      "url": "https://tray.ai",
+      "pricing": "https://tray.ai/pricing",
+      "free_status": "Free trial",
+      "limits": "Free trial; full platform is paid.",
+      "best_for": "Business integrations"
+    },
+    {
+      "name": "Workato",
+      "slug": "workato",
+      "category": "automation",
+      "description": "Enterprise automation and integration platform.",
+      "url": "https://www.workato.com",
+      "pricing": "https://www.workato.com/pricing",
+      "free_status": "Paid",
+      "limits": "No meaningful free tier — reference only.",
+      "best_for": "Enterprise iPaaS"
+    },
+    {
+      "name": "Integrately",
+      "slug": "integrately",
+      "category": "automation",
+      "description": "One-click and prompt-assisted automation setup.",
+      "url": "https://integrately.com",
+      "pricing": "https://integrately.com/pricing",
+      "free_status": "Free tier",
+      "limits": "Free plan with limited automations/tasks.",
+      "best_for": "Quick preset automations"
+    },
+    {
+      "name": "Dify",
+      "slug": "dify",
+      "category": "ai-agents",
+      "description": "Open-source visual platform to build AI apps and agents with RAG and tools.",
+      "url": "https://dify.ai",
+      "pricing": "https://dify.ai/pricing",
+      "free_status": "Open source",
+      "limits": "Free self-hosted; cloud has a free sandbox tier with limits.",
+      "best_for": "Real AI apps with documents"
+    },
+    {
+      "name": "Flowise",
+      "slug": "flowise",
+      "category": "ai-agents",
+      "description": "Open-source drag-and-drop builder for LangChain-based agents.",
+      "url": "https://flowiseai.com",
+      "pricing": "https://flowiseai.com/pricing",
+      "free_status": "Open source",
+      "limits": "Completely free and open source; model/API costs may apply.",
+      "best_for": "Visual agent flows"
+    },
+    {
+      "name": "Langflow",
+      "slug": "langflow",
+      "category": "ai-agents",
+      "description": "Open-source visual framework for building and testing AI agents.",
+      "url": "https://www.langflow.org",
+      "pricing": "https://www.langflow.org/pricing",
+      "free_status": "Open source",
+      "limits": "Free open-source tool; model costs depend on provider.",
+      "best_for": "Experimenting with agents"
+    },
+    {
+      "name": "Coze",
+      "slug": "coze",
+      "category": "ai-agents",
+      "description": "Bot/agent builder with prompts, plugins, and workflows.",
+      "url": "https://www.coze.com",
+      "pricing": "https://www.coze.com/pricing",
+      "free_status": "Free tier",
+      "limits": "Free tier with publishing limits; paid plans add more.",
+      "best_for": "Chatbots for social platforms"
+    },
+    {
+      "name": "AnythingLLM",
+      "slug": "anythingllm",
+      "category": "ai-agents",
+      "description": "Open-source all-in-one app to chat with your documents and build AI apps.",
+      "url": "https://anythingllm.com",
+      "pricing": "https://anythingllm.com/pricing",
+      "free_status": "Open source",
+      "limits": "Free desktop/self-hosted edition; paid cloud optional.",
+      "best_for": "Private document chat"
+    },
+    {
+      "name": "Open WebUI",
+      "slug": "open-webui",
+      "category": "ai-agents",
+      "description": "Open-source self-hosted AI interface with tools, pipelines, and model support.",
+      "url": "https://github.com/open-webui/open-webui",
+      "pricing": "https://github.com/open-webui/open-webui/pricing",
+      "free_status": "Open source",
+      "limits": "Free and open source; needs a model (local or API).",
+      "best_for": "Self-hosted AI portal"
+    },
+    {
+      "name": "LobeChat",
+      "slug": "lobechat",
+      "category": "ai-agents",
+      "description": "Open-source chat UI with plugins, agents, and multi-model support.",
+      "url": "https://lobehub.com",
+      "pricing": "https://lobehub.com/pricing",
+      "free_status": "Open source",
+      "limits": "Free open-source version; cloud service has paid tiers.",
+      "best_for": "Custom AI chat experience"
+    },
+    {
+      "name": "LibreChat",
+      "slug": "librechat",
+      "category": "ai-agents",
+      "description": "Open-source ChatGPT-like client with agents and multi-provider support.",
+      "url": "https://www.librechat.ai",
+      "pricing": "https://www.librechat.ai/pricing",
+      "free_status": "Open source",
+      "limits": "Free open source; model usage costs depend on provider.",
+      "best_for": "Multi-model chat client"
+    },
+    {
+      "name": "LangChain",
+      "slug": "langchain",
+      "category": "ai-agents",
+      "description": "Popular open-source framework for building LLM applications in code.",
+      "url": "https://www.langchain.com",
+      "pricing": "https://www.langchain.com/pricing",
+      "free_status": "Open source",
+      "limits": "Free and open source; model/API costs apply.",
+      "best_for": "Building AI apps in Python/JS"
+    },
+    {
+      "name": "LangGraph",
+      "slug": "langgraph",
+      "category": "ai-agents",
+      "description": "Open-source library for building stateful, multi-step AI agents.",
+      "url": "https://langchain-ai.github.io/langgraph",
+      "pricing": "https://langchain-ai.github.io/langgraph/pricing",
+      "free_status": "Open source",
+      "limits": "Free and open source; model costs apply.",
+      "best_for": "Stateful agent workflows"
+    },
+    {
+      "name": "Gradio",
+      "slug": "gradio",
+      "category": "ai-agents",
+      "description": "Python library to quickly build and share web UIs for AI models.",
+      "url": "https://www.gradio.app",
+      "pricing": "https://www.gradio.app/pricing",
+      "free_status": "Open source",
+      "limits": "Free and open source; optional paid Spaces hosting.",
+      "best_for": "Sharing ML demos"
+    },
+    {
+      "name": "Streamlit",
+      "slug": "streamlit",
+      "category": "ai-agents",
+      "description": "Python framework for building data/AI web apps quickly.",
+      "url": "https://streamlit.io",
+      "pricing": "https://streamlit.io/pricing",
+      "free_status": "Open source",
+      "limits": "Free and open source; optional paid cloud hosting.",
+      "best_for": "Data apps and dashboards"
+    },
+    {
+      "name": "Rosebud AI",
+      "slug": "rosebud-ai",
+      "category": "games",
+      "description": "Prompt → playable game or 3D world directly in the browser.",
+      "url": "https://rosebud.ai",
+      "pricing": "https://rosebud.ai/pricing",
+      "free_status": "Free credits",
+      "limits": "Free credits to start; paid plans for more generation and commercial use.",
+      "best_for": "Instant game prototypes"
+    },
+    {
+      "name": "Ludo.ai",
+      "slug": "ludo-ai",
+      "category": "games",
+      "description": "AI game design assistant for ideas, mechanics, and asset generation.",
+      "url": "https://ludo.ai",
+      "pricing": "https://ludo.ai/pricing",
+      "free_status": "Free tier",
+      "limits": "Free tier with limited credits; paid plans unlock more.",
+      "best_for": "Game ideation"
+    },
+    {
+      "name": "Scenario",
+      "slug": "scenario",
+      "category": "games",
+      "description": "Generate consistent, style-matched game art and assets.",
+      "url": "https://www.scenario.com",
+      "pricing": "https://www.scenario.com/pricing",
+      "free_status": "Free credits",
+      "limits": "Free credits monthly; paid plans for more and commercial rights.",
+      "best_for": "Game art without an artist"
+    },
+    {
+      "name": "GDevelop AI",
+      "slug": "gdevelop-ai",
+      "category": "games",
+      "description": "No-code game maker with AI-assisted event generation.",
+      "url": "https://gdevelop.io",
+      "pricing": "https://gdevelop.io/pricing",
+      "free_status": "Free",
+      "limits": "Free and open source; paid plans add extra features.",
+      "best_for": "No-code 2D/3D games"
+    },
+    {
+      "name": "Construct 3",
+      "slug": "construct-3",
+      "category": "games",
+      "description": "Browser-based game builder with some AI helpers.",
+      "url": "https://www.construct.net",
+      "pricing": "https://www.construct.net/pricing",
+      "free_status": "Free tier",
+      "limits": "Free starter plan with limits; paid plans unlock full features.",
+      "best_for": "Browser game development"
+    },
+    {
+      "name": "Roblox Studio AI",
+      "slug": "roblox-studio-ai",
+      "category": "games",
+      "description": "AI-assisted scripting and creation inside Roblox Studio.",
+      "url": "https://create.roblox.com",
+      "pricing": "https://create.roblox.com/pricing",
+      "free_status": "Free",
+      "limits": "Free to use with a Roblox account.",
+      "best_for": "Roblox experiences"
+    },
+    {
+      "name": "Unity Muse",
+      "slug": "unity-muse",
+      "category": "games",
+      "description": "AI assistant for Unity game development (chat, texture/sprite generation).",
+      "url": "https://unity.com/muse",
+      "pricing": "https://unity.com/muse/pricing",
+      "free_status": "Free trial",
+      "limits": "Limited free access; full use requires a Unity paid plan.",
+      "best_for": "Unity development"
+    },
+    {
+      "name": "Unity Sentis",
+      "slug": "unity-sentis",
+      "category": "games",
+      "description": "Run neural networks inside Unity games for AI features.",
+      "url": "https://unity.com/sentis",
+      "pricing": "https://unity.com/sentis/pricing",
+      "free_status": "Free / package",
+      "limits": "Available as a package; check licensing for commercial use.",
+      "best_for": "In-game AI"
+    },
+    {
+      "name": "Godot Engine",
+      "slug": "godot-engine",
+      "category": "games",
+      "description": "Open-source game engine; pair it with any AI chat for code help.",
+      "url": "https://godotengine.org",
+      "pricing": "https://godotengine.org/pricing",
+      "free_status": "Open source",
+      "limits": "Completely free and open source, no royalties.",
+      "best_for": "Learning real game development"
+    },
+    {
+      "name": "Ollama",
+      "slug": "ollama",
+      "category": "local-models",
+      "description": "Run open coding models locally with a simple command — the easiest entry to local AI.",
+      "url": "https://ollama.com",
+      "pricing": "https://ollama.com/pricing",
+      "free_status": "Open source",
+      "limits": "Free and open source; you only pay for your hardware/electricity.",
+      "best_for": "Private, free coding help",
+      "install_override": [
+        "Linux/macOS: `curl -fsSL https://ollama.com/install.sh | sh`",
+        "Windows: download the installer from ollama.com.",
+        "Pull a code model: `ollama pull qwen2.5-coder`",
+        "Chat: `ollama run qwen2.5-coder` then type your coding prompt.",
+        "Connect it to VS Code via Continue or Cline for in-editor help."
+      ]
+    },
+    {
+      "name": "LM Studio",
+      "slug": "lm-studio",
+      "category": "local-models",
+      "description": "Desktop app to discover and run local models with a chat UI and OpenAI-compatible server.",
+      "url": "https://lmstudio.ai",
+      "pricing": "https://lmstudio.ai/pricing",
+      "free_status": "Free",
+      "limits": "Free app; models are free to download (check each model's license).",
+      "best_for": "GUI-based local models",
+      "install_override": [
+        "Download LM Studio for your OS from lmstudio.ai.",
+        "Install and open it.",
+        "Search for a code model (e.g. Qwen2.5 Coder) and download it.",
+        "Open the chat tab and start prompting — no account required."
+      ]
+    },
+    {
+      "name": "GPT4All",
+      "slug": "gpt4all",
+      "category": "local-models",
+      "description": "Free local AI chat that runs on ordinary laptops.",
+      "url": "https://gpt4all.io",
+      "pricing": "https://gpt4all.io/pricing",
+      "free_status": "Free",
+      "limits": "Free app and free models; no account or API key needed.",
+      "best_for": "Low-spec machines",
+      "install_override": [
+        "Download GPT4All from gpt4all.io and install it.",
+        "Choose and download a bundled model.",
+        "Start chatting and ask for code or explanations."
+      ]
+    },
+    {
+      "name": "Qwen2.5-Coder",
+      "slug": "qwen2-5-coder",
+      "category": "local-models",
+      "description": "Open-weight code model family from Alibaba, strong at coding tasks.",
+      "url": "https://huggingface.co/Qwen",
+      "pricing": "https://huggingface.co/Qwen/pricing",
+      "free_status": "Open source",
+      "limits": "Free open weights; run via Ollama, LM Studio, or your own setup.",
+      "best_for": "Local code generation",
+      "install_override": [
+        "Install Ollama first (see the Ollama guide).",
+        "Run `ollama pull qwen2.5-coder`",
+        "Run `ollama run qwen2.5-coder` and ask a coding question."
+      ]
+    },
+    {
+      "name": "DeepSeek-Coder / DeepSeek-V3",
+      "slug": "deepseek-coder-deepseek-v3",
+      "category": "local-models",
+      "description": "Open-weight code models known for strong performance at low cost.",
+      "url": "https://github.com/deepseek-ai",
+      "pricing": "https://github.com/deepseek-ai/pricing",
+      "free_status": "Open source",
+      "limits": "Free open weights; hosted API is separately billed.",
+      "best_for": "High-quality local code",
+      "install_override": [
+        "Install Ollama or LM Studio.",
+        "Pull a DeepSeek code model, e.g. `ollama pull deepseek-coder`.",
+        "Prompt it to write or review code locally."
+      ]
+    },
+    {
+      "name": "StarCoder2",
+      "slug": "starcoder2",
+      "category": "local-models",
+      "description": "Open-source code model by BigCode / Hugging Face.",
+      "url": "https://huggingface.co/bigcode",
+      "pricing": "https://huggingface.co/bigcode/pricing",
+      "free_status": "Open source",
+      "limits": "Free open weights under a permissive license.",
+      "best_for": "Open research model",
+      "install_override": [
+        "Install Ollama or Hugging Face Transformers.",
+        "Download a StarCoder2 variant and run it locally.",
+        "Use it for completions or code generation."
+      ]
+    },
+    {
+      "name": "CodeLlama",
+      "slug": "codellama",
+      "category": "local-models",
+      "description": "Meta's open family of code-focused Llama models.",
+      "url": "https://www.llama.com",
+      "pricing": "https://www.llama.com/pricing",
+      "free_status": "Open source",
+      "limits": "Free weights under the Llama license (some usage conditions apply).",
+      "best_for": "Versatile local coding",
+      "install_override": [
+        "Install Ollama: `ollama pull codellama`",
+        "Run `ollama run codellama` and ask for code."
+      ]
+    },
+    {
+      "name": "Codestral",
+      "slug": "codestral",
+      "category": "local-models",
+      "description": "Mistral's code model with a free tier for qualified users.",
+      "url": "https://mistral.ai/products/codestral",
+      "pricing": "https://mistral.ai/products/codestral/pricing",
+      "free_status": "Free tier",
+      "limits": "Free tier for qualifying users/requests; otherwise API is paid.",
+      "best_for": "Mistral code model",
+      "install_override": [
+        "Check eligibility for the free tier on the official site.",
+        "Get an API key or download open weights where available.",
+        "Connect it to Continue/Cline or use the playground."
+      ]
+    },
+    {
+      "name": "text-generation-webui",
+      "slug": "text-generation-webui",
+      "category": "local-models",
+      "description": "Open-source web UI for running local language models with many options.",
+      "url": "https://github.com/oobabooga/text-generation-webui",
+      "pricing": "https://github.com/oobabooga/text-generation-webui/pricing",
+      "free_status": "Open source",
+      "limits": "Free and open source; model weights may have their own licenses.",
+      "best_for": "Advanced local setup",
+      "install_override": [
+        "Clone the repo: `git clone https://github.com/oobabooga/text-generation-webui.git`",
+        "Run the one-click installer for your OS.",
+        "Download a code-capable model through the Model tab.",
+        "Start the server and use the chat tab."
+      ]
+    },
+    {
+      "name": "Scratch",
+      "slug": "scratch",
+      "category": "learn",
+      "description": "Visual block-based coding from MIT — the gentlest possible intro to program logic.",
+      "url": "https://scratch.mit.edu",
+      "pricing": "https://scratch.mit.edu/pricing",
+      "free_status": "Free",
+      "limits": "Completely free.",
+      "best_for": "Absolute beginners and kids"
+    },
+    {
+      "name": "Code.org",
+      "slug": "code-org",
+      "category": "learn",
+      "description": "Free guided courses including introductory AI and prompt activities.",
+      "url": "https://code.org",
+      "pricing": "https://code.org/pricing",
+      "free_status": "Free",
+      "limits": "Completely free.",
+      "best_for": "School-age beginners"
+    },
+    {
+      "name": "freeCodeCamp",
+      "slug": "freecodecamp",
+      "category": "learn",
+      "description": "Full free coding curriculum with projects and certifications.",
+      "url": "https://www.freecodecamp.org",
+      "pricing": "https://www.freecodecamp.org/pricing",
+      "free_status": "Free",
+      "limits": "Completely free, no ads/paywall.",
+      "best_for": "Structured self-study"
+    },
+    {
+      "name": "Replit Learn",
+      "slug": "replit-learn",
+      "category": "learn",
+      "description": "Interactive browser-based coding lessons and practice.",
+      "url": "https://replit.com/learn",
+      "pricing": "https://replit.com/learn/pricing",
+      "free_status": "Free tier",
+      "limits": "Free lessons; extra compute/workspace features may be paid.",
+      "best_for": "Learning by doing"
+    },
+    {
+      "name": "CodePen",
+      "slug": "codepen",
+      "category": "learn",
+      "description": "Write HTML/CSS/JavaScript in the browser and see results instantly.",
+      "url": "https://codepen.io",
+      "pricing": "https://codepen.io/pricing",
+      "free_status": "Free tier",
+      "limits": "Free public pens; private pens require Pro.",
+      "best_for": "Front-end practice"
+    },
+    {
+      "name": "Khan Academy",
+      "slug": "khan-academy",
+      "category": "learn",
+      "description": "Free lessons in programming and computer science.",
+      "url": "https://www.khanacademy.org",
+      "pricing": "https://www.khanacademy.org/pricing",
+      "free_status": "Free",
+      "limits": "Completely free.",
+      "best_for": "Beginner CS concepts"
+    },
+    {
+      "name": "CS50",
+      "slug": "cs50",
+      "category": "learn",
+      "description": "Harvard's famous introductory computer science course, audit free on edX.",
+      "url": "https://cs50.harvard.edu",
+      "pricing": "https://cs50.harvard.edu/pricing",
+      "free_status": "Free to audit",
+      "limits": "Audit free; verified certificate costs extra.",
+      "best_for": "Serious beginners"
+    },
+    {
+      "name": "MDN Web Docs",
+      "slug": "mdn-web-docs",
+      "category": "learn",
+      "description": "The authoritative free reference for HTML, CSS, JavaScript, and web APIs.",
+      "url": "https://developer.mozilla.org",
+      "pricing": "https://developer.mozilla.org/pricing",
+      "free_status": "Free",
+      "limits": "Completely free and open.",
+      "best_for": "Looking things up"
+    }
+  ]
+}
