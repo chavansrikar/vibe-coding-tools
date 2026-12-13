@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/chavansrikar/vibe-coding-tools/blob/main/data/schema.json",
+  "title": "Vibe coding tools directory entry",
+  "description": "Schema shared by tools.json, priority_tools.json and ai_tools_extra.json. Free-tier wording must stay qualitative.",
+  "type": "object",
+  "required": ["name", "slug", "category", "description", "url", "pricing", "free_status", "limits", "best_for"],
+  "properties": {
+    "name": {"type": "string", "minLength": 2},
+    "slug": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+    "category": {"type": "string", "minLength": 2},
+    "description": {"type": "string", "minLength": 10},
+    "url": {"type": "string", "pattern": "^https://"},
+    "pricing": {"type": "string", "pattern": "^https://"},
+    "free_status": {
+      "type": "string",
+      "enum": ["Free", "Free tier", "Free credits", "Free trial", "Free starter", "Open source", "Limited / paid", "Paid", "Paid (API)", "Free / varies", "Free to audit"]
+    },
+    "limits": {"type": "string", "minLength": 10},
+    "best_for": {"type": "string", "minLength": 3},
+    "rank": {"type": "integer", "minimum": 1},
+    "group": {"type": "string", "minLength": 2},
+    "why_priority": {"type": "string", "minLength": 10},
+    "why_added": {"type": "string", "minLength": 10},
+    "steps": {"type": "array", "items": {"type": "string"}, "minItems": 3},
+    "prompt": {"type": "string", "minLength": 10},
+    "install_override": {"type": "array", "items": {"type": "string"}}
+  },
+  "additionalProperties": true
+}

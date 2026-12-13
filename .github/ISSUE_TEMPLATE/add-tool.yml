@@ -1,0 +1,81 @@
+name: Add an AI tool
+description: Suggest a new tool for one of the three tracks
+title: "[Add tool] "
+labels: ["new tool"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping the directory grow. Please check the existing 210 tools first.
+        We avoid duplicates and we never publish exact prices.
+  - type: dropdown
+    id: track
+    attributes:
+      label: Which track?
+      options:
+        - Full 155-tool directory
+        - Priority 30 (free tools for efficient building)
+        - AI tools extra (agents, compute, local, frameworks, content)
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Tool name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Official website (https URL)
+    validations:
+      required: true
+  - type: input
+    id: pricing
+    attributes:
+      label: Official pricing or limits page (https URL)
+    validations:
+      required: true
+  - type: dropdown
+    id: free_status
+    attributes:
+      label: Free status
+      options:
+        - Free
+        - Free tier
+        - Free credits
+        - Free trial
+        - Open source
+        - Paid (reference only)
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: One-sentence description
+    validations:
+      required: true
+  - type: textarea
+    id: best_for
+    attributes:
+      label: Best for (one short phrase)
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: What are the free limits?
+      description: Describe qualitatively. Do not quote exact prices.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched the repo and this tool is not already listed.
+          required: true
+        - label: I verified the official links work.
+          required: true
+        - label: I will not include personal or credential information.
+          required: true

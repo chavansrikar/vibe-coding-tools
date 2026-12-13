@@ -1,0 +1,41 @@
+# Vibe Coding Tools
+
+> A beginner-friendly, community-maintained directory of 210 free and open AI tools for building apps: prompt-to-app builders, AI editors, terminal agents, automation, local models, free hosting and learning resources. Every tool has an individual guide with official links and qualitative free-tier limits.
+
+This file follows the llms.txt convention so AI assistants and crawlers can understand the repository quickly.
+
+## Primary documents
+
+- [README — full directory and quick start](README.md): 155 tools, 11 categories, quick start and example prompts.
+- [Priority 30 — free tools for efficient building](docs/PRIORITY-30.md): 30 ranked additional tools in six stages.
+- [AI tools extra — 25 more free and open tools](docs/AI-TOOLS-EXTRA.md): agents, free compute, local models, frameworks and content tools.
+- [Beginner walkthrough](docs/beginner-walkthrough.md): first app in six steps.
+- [FAQ](docs/FAQ.md): common questions about vibe coding and this directory.
+- [SEO and growth plan](docs/SEO.md): how the repo is promoted and how to contribute.
+
+## Guides by topic
+
+- [All-in-one prompt → app builders](docs/categories/all-in-one.md)
+- [AI code editors and IDEs](docs/categories/ai-editors.md)
+- [Terminal / CLI AI agents](docs/categories/cli-agents.md)
+- [General AI chat](docs/categories/ai-chat.md)
+- [UI, website and design generators](docs/categories/ui-website.md)
+- [No-code and low-code builders](docs/categories/no-code.md)
+- [Workflow and automation builders](docs/categories/automation.md)
+- [AI app and agent builders](docs/categories/ai-agents.md)
+- [Game, 3D and creative builders](docs/categories/games.md)
+- [Local and self-hosted coding models](docs/categories/local-models.md)
+- [Learn while you vibe](docs/categories/learn.md)
+- [Priority 30 individual guides](docs/priority-tools/)
+- [AI tools extra individual guides](docs/ai-tools-extra/)
+
+## Contributing
+
+- [CONTRIBUTING.md](CONTRIBUTING.md) — three tracks, validation and pull request flow.
+- [Add an AI tool issue form](.github/ISSUE_TEMPLATE/add-tool.yml)
+- [Code of Conduct](CODE_OF_CONDUCT.md)
+- [Security policy](SECURITY.md)
+
+## Rules
+
+Free plans, credits and limits change frequently. Every guide links to official pricing and describes limits qualitatively. No exact prices, credentials or personal information are published.

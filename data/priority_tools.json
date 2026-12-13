@@ -1,0 +1,639 @@
+{
+  "title": "Priority 30 — free tools for building efficiently",
+  "description": "A separate, high-priority track of 30 additional tools chosen for fast building and genuine free access. These are not part of the original 155-tool directory; they are a curated shortlist for getting a project built, tested and hosted at zero cost.",
+  "note": "Free plans, credits and limits change frequently. Every entry links to official pricing — verify before relying on a free tier. 'Free' may mean a free tier, free credits or open source.",
+  "groups": [
+    {
+      "key": "start-free",
+      "title": "1. Start free, no setup",
+      "description": "Browser-based places to begin building immediately without paying or installing anything."
+    },
+    {
+      "key": "assist-review",
+      "title": "2. AI assistants, reviewers & free models",
+      "description": "Tools that review, refactor, secure and generate code while staying inside a free tier."
+    },
+    {
+      "key": "backend-host",
+      "title": "3. Free backend & hosting",
+      "description": "Databases, auth, APIs and hosting that let you publish a real project for free."
+    },
+    {
+      "key": "agent-power",
+      "title": "4. Agent superpowers: MCP, browser & data",
+      "description": "Give an AI agent hands: browser control, tool connections, web search and scraping."
+    },
+    {
+      "key": "observe",
+      "title": "5. Observe, test & search",
+      "description": "Free ways to trace what an AI app is doing and find reliable information for it."
+    },
+    {
+      "key": "python-web",
+      "title": "6. Python to web, fast",
+      "description": "Turn Python code into a shareable web app with little or no front-end work."
+    }
+  ],
+  "tools": [
+    {
+      "rank": 1,
+      "slug": "google-ai-studio",
+      "name": "Google AI Studio",
+      "group": "start-free",
+      "free_status": "Free tier",
+      "url": "https://aistudio.google.com",
+      "pricing": "https://ai.google.dev/pricing",
+      "limits": "Free access to Gemini models with per-minute and daily request limits; higher limits need a paid API key.",
+      "best_for": "Prompt-to-code experiments with Gemini",
+      "why_priority": "The fastest zero-cost way to turn a plain-English idea into working code, with no local setup and no card required.",
+      "description": "Google's browser workspace for prompting Gemini models. You can generate code, compare responses, and export a project to your own editor or to an API key.",
+      "steps": [
+        "Open https://aistudio.google.com and sign in with a Google account.",
+        "Choose Chat or Build and describe exactly what you want to make.",
+        "Ask for code only, then copy it into a file such as index.html or app.py.",
+        "Use Get API key only when you want to call the model from your own app."
+      ],
+      "prompt": "Write a single HTML file with a to-do list: an input, an Add button, a Done checkbox and a Delete button. Save tasks in localStorage. Return only the code."
+    },
+    {
+      "rank": 2,
+      "slug": "firebase-studio",
+      "name": "Firebase Studio",
+      "group": "start-free",
+      "free_status": "Free tier",
+      "url": "https://studio.firebase.google.com",
+      "pricing": "https://firebase.google.com/pricing",
+      "limits": "Free tier includes a limited number of workspace credits and previews; heavier usage and production hosting are billed.",
+      "best_for": "Prompt-to-app with a real backend attached",
+      "why_priority": "Combines an AI app builder with Firebase auth, database and hosting, so a prototype can become a deployed app in one place.",
+      "description": "Google's agentic workspace that turns a description into a full-stack app connected to Firebase services, with a browser IDE and preview.",
+      "steps": [
+        "Open Firebase Studio and sign in with Google.",
+        "Choose to create an app from a prompt and paste a specific description.",
+        "Review the generated files and preview the running app.",
+        "Connect Firebase Authentication or Firestore only when the app needs them."
+      ],
+      "prompt": "Build a to-do web app with email sign-in and a Firestore list of tasks. Include add, done and delete. Explain which files you changed."
+    },
+    {
+      "rank": 3,
+      "slug": "github-codespaces",
+      "name": "GitHub Codespaces",
+      "group": "start-free",
+      "free_status": "Free tier",
+      "url": "https://github.com/features/codespaces",
+      "pricing": "https://github.com/features/codespaces",
+      "limits": "Free monthly usage allowance for personal accounts; compute time beyond the allowance is billed.",
+      "best_for": "A full VS Code environment in the browser",
+      "why_priority": "Gives beginners a real development environment without installing anything, and it works on any laptop.",
+      "description": "Cloud-hosted VS Code environments that start from a GitHub repository, complete with a terminal, extensions and port forwarding.",
+      "steps": [
+        "Open a repository on GitHub and click Code, then Codespaces, then Create codespace.",
+        "Wait for the browser IDE to load.",
+        "Open the terminal and run your project as the AI assistant instructs.",
+        "Commit from the Source Control panel when it works."
+      ],
+      "prompt": "Create a devcontainer.json that installs Node.js 20 and Python 3.12, and a README with the commands to run this project."
+    },
+    {
+      "rank": 4,
+      "slug": "gitpod",
+      "name": "Gitpod",
+      "group": "start-free",
+      "free_status": "Free tier",
+      "url": "https://www.gitpod.io",
+      "pricing": "https://www.gitpod.io/pricing",
+      "limits": "Free tier has a limited number of workspace hours per month; larger machines and more hours are paid.",
+      "best_for": "One-click cloud workspaces from a repo",
+      "why_priority": "Turns any GitHub repository into a ready-to-code environment in one click, which avoids local setup problems entirely.",
+      "description": "Automated cloud development environments that open directly from a Git repository with all dependencies preinstalled.",
+      "steps": [
+        "Sign in with GitHub at gitpod.io.",
+        "Prefix a repo URL with gitpod.io/# to open a workspace.",
+        "Use the integrated terminal and editor to build.",
+        "Stop the workspace when finished to save free hours."
+      ],
+      "prompt": "Add a .gitpod.yml that installs dependencies and starts this app automatically when the workspace opens."
+    },
+    {
+      "rank": 5,
+      "slug": "glitch",
+      "name": "Glitch",
+      "group": "start-free",
+      "free_status": "Free tier",
+      "url": "https://glitch.com",
+      "pricing": "https://glitch.com/pricing",
+      "limits": "Free projects are public and sleep when inactive; private projects and always-on apps need a paid plan.",
+      "best_for": "Remixing and hosting small web apps",
+      "why_priority": "You can remix an existing app, edit it in the browser, and get a public URL in seconds — ideal for learning by example.",
+      "description": "A friendly browser IDE where projects are public, remixable and hosted automatically with a shareable URL.",
+      "steps": [
+        "Create a free account and click New Project.",
+        "Choose a starter app or remix an existing one.",
+        "Edit files in the browser and watch the live preview.",
+        "Share the project URL or remix it into your own copy."
+      ],
+      "prompt": "Remix this app and add a dark theme, then explain in the README which files you changed."
+    },
+    {
+      "rank": 6,
+      "slug": "coderabbit",
+      "name": "CodeRabbit",
+      "group": "assist-review",
+      "free_status": "Free tier",
+      "url": "https://www.coderabbit.ai",
+      "pricing": "https://www.coderabbit.ai/pricing",
+      "limits": "Free AI reviews for public repositories with limited features; private repositories and advanced reviews are paid.",
+      "best_for": "Free AI code review on pull requests",
+      "why_priority": "Catches bugs and explains problems in plain language before you publish, which is exactly what a beginner needs.",
+      "description": "An AI code reviewer that comments on pull requests, suggests fixes and can learn your project's conventions.",
+      "steps": [
+        "Install the CodeRabbit GitHub app on a public repository.",
+        "Open a pull request with your changes.",
+        "Read the review comments and ask CodeRabbit to explain anything unclear.",
+        "Apply the suggested fixes and push again."
+      ],
+      "prompt": "Review this pull request for bugs and security issues. Explain each problem simply and suggest a fix."
+    },
+    {
+      "rank": 7,
+      "slug": "qodo",
+      "name": "Qodo (formerly CodiumAI)",
+      "group": "assist-review",
+      "free_status": "Free tier",
+      "url": "https://www.qodo.ai",
+      "pricing": "https://www.qodo.ai/pricing",
+      "limits": "Free tier covers individual use with limited reviews and tests; team features require a paid plan.",
+      "best_for": "Generating tests and reviewing code",
+      "why_priority": "Automatically writes tests for AI-generated code, which helps beginners trust that a project actually works.",
+      "description": "AI tools for code review and test generation that run in your IDE and in GitHub pull requests.",
+      "steps": [
+        "Install the Qodo extension or connect it to your repository.",
+        "Open a file and ask it to generate tests for a function.",
+        "Run the generated tests locally.",
+        "Use the review feature on a pull request before merging."
+      ],
+      "prompt": "Generate tests for this function, including one edge case, and explain what each test checks."
+    },
+    {
+      "rank": 8,
+      "slug": "sourcery",
+      "name": "Sourcery",
+      "group": "assist-review",
+      "free_status": "Free tier",
+      "url": "https://sourcery.ai",
+      "pricing": "https://sourcery.ai/pricing",
+      "limits": "Free tier for individuals with a limited number of refactorings; team features are paid.",
+      "best_for": "Cleaning up AI-generated code",
+      "why_priority": "Makes messy generated code readable, which is the fastest way to learn what the AI actually wrote.",
+      "description": "An AI refactoring assistant for Python and JavaScript that suggests simpler, cleaner versions of your code.",
+      "steps": [
+        "Install Sourcery in VS Code, PyCharm or another supported editor.",
+        "Open a Python or JavaScript file.",
+        "Accept a refactoring suggestion and read the diff.",
+        "Run your tests again to confirm nothing broke."
+      ],
+      "prompt": "Refactor this function to be simpler and add a short comment explaining what it does."
+    },
+    {
+      "rank": 9,
+      "slug": "snyk-code",
+      "name": "Snyk Code",
+      "group": "assist-review",
+      "free_status": "Free tier",
+      "url": "https://snyk.io",
+      "pricing": "https://snyk.io/pricing",
+      "limits": "Free tier includes a limited number of code scans per month for individuals; private and team scanning is paid.",
+      "best_for": "Free security scanning of generated code",
+      "why_priority": "AI-generated code can contain insecure patterns; a free scan gives a beginner a safety check before publishing.",
+      "description": "AI-powered static application security testing that finds vulnerabilities and shows how to fix them.",
+      "steps": [
+        "Create a free Snyk account and connect a repository.",
+        "Run a code scan from the dashboard or install the editor extension.",
+        "Open a finding and read the suggested fix.",
+        "Rescan after fixing to confirm the issue is gone."
+      ],
+      "prompt": "Check this code for common security problems and explain how to fix each one."
+    },
+    {
+      "rank": 10,
+      "slug": "github-models",
+      "name": "GitHub Models",
+      "group": "assist-review",
+      "free_status": "Free tier",
+      "url": "https://github.com/marketplace/models",
+      "pricing": "https://github.com/marketplace/models",
+      "limits": "Free playground and API requests with rate limits tied to your GitHub account; production use needs a paid Azure API key.",
+      "best_for": "Trying many models with one GitHub login",
+      "why_priority": "Lets you compare models for free before wiring one into a project, using the GitHub account you already have.",
+      "description": "A marketplace and playground for AI models accessible from GitHub, with a free tier for experimentation.",
+      "steps": [
+        "Open GitHub Models and sign in with GitHub.",
+        "Choose a model and try a prompt in the playground.",
+        "Compare two models on the same task.",
+        "Copy the API snippet only when you are ready to use it in your app."
+      ],
+      "prompt": "Compare two models on this task and tell me which gave the cleaner code and why."
+    },
+    {
+      "rank": 11,
+      "slug": "huggingface-inference-api",
+      "name": "Hugging Face Inference API",
+      "group": "assist-review",
+      "free_status": "Free tier",
+      "url": "https://huggingface.co/inference-api",
+      "pricing": "https://huggingface.co/pricing",
+      "limits": "Free serverless inference with rate limits; paid endpoints give dedicated capacity and higher quotas.",
+      "best_for": "Calling open models from a small app",
+      "why_priority": "Gives free programmatic access to open models, so a project can use AI without paying for a commercial API.",
+      "description": "Hosted inference for thousands of open models, callable from a browser or script with a free token.",
+      "steps": [
+        "Create a free Hugging Face account and generate a read token.",
+        "Open a model page and try the Inference widget.",
+        "Copy the request example into your app.",
+        "Keep the token in an environment variable, never in source code."
+      ],
+      "prompt": "Show me how to call this model from JavaScript using fetch, with the token stored in an environment variable."
+    },
+    {
+      "rank": 12,
+      "slug": "supabase",
+      "name": "Supabase",
+      "group": "backend-host",
+      "free_status": "Free tier",
+      "url": "https://supabase.com",
+      "pricing": "https://supabase.com/pricing",
+      "limits": "Free project includes a small database, storage and auth allowance; projects pause after extended inactivity.",
+      "best_for": "Free Postgres, auth and storage",
+      "why_priority": "Adds a real database and login to a prototype without a credit card, which is the usual point where free projects stop working.",
+      "description": "An open-source Firebase alternative with Postgres, authentication, storage and vector search on a generous free tier.",
+      "steps": [
+        "Sign up at supabase.com and create a new project.",
+        "Create a table named tasks with a text column.",
+        "Turn on Row Level Security before adding real users.",
+        "Copy the project URL and anon key into your app's environment file."
+      ],
+      "prompt": "Create a Supabase table for tasks with id, text and done, and write the JavaScript to add, list and delete tasks."
+    },
+    {
+      "rank": 13,
+      "slug": "appwrite",
+      "name": "Appwrite",
+      "group": "backend-host",
+      "free_status": "Open source",
+      "url": "https://appwrite.io",
+      "pricing": "https://appwrite.io/pricing",
+      "limits": "Free self-hosted community edition; the cloud free tier has usage limits and paid plans add capacity.",
+      "best_for": "Self-hosted backend for private projects",
+      "why_priority": "Gives the same backend capabilities as a hosted service but can run on your own machine, so data stays private and free.",
+      "description": "An open-source backend platform providing databases, auth, storage and functions with SDKs for many languages.",
+      "steps": [
+        "Install Appwrite locally with Docker, or create a free cloud project.",
+        "Create a database and a tasks collection.",
+        "Register an app platform and copy the SDK snippet.",
+        "Call the SDK from your front end to save tasks."
+      ],
+      "prompt": "Write the Appwrite JavaScript to create a document in a tasks collection and list all documents."
+    },
+    {
+      "rank": 14,
+      "slug": "pocketbase",
+      "name": "PocketBase",
+      "group": "backend-host",
+      "free_status": "Open source",
+      "url": "https://pocketbase.io",
+      "pricing": "https://github.com/pocketbase/pocketbase",
+      "limits": "Completely free and open source; you only need a machine to run it.",
+      "best_for": "A one-file backend you can run anywhere",
+      "why_priority": "A single executable gives you a database, auth and an admin UI, which is the simplest possible free backend for a small app.",
+      "description": "An open-source, single-file backend with SQLite, realtime subscriptions, auth and an admin dashboard.",
+      "steps": [
+        "Download the PocketBase executable for your OS.",
+        "Run it with ./pocketbase serve and open the admin UI at localhost:8090.",
+        "Create a tasks collection with a text and a boolean field.",
+        "Use the JavaScript SDK from your app to create and read records."
+      ],
+      "prompt": "Create a PocketBase collection for tasks and show the JavaScript to add, toggle and delete a record."
+    },
+    {
+      "rank": 15,
+      "slug": "neon",
+      "name": "Neon",
+      "group": "backend-host",
+      "free_status": "Free tier",
+      "url": "https://neon.tech",
+      "pricing": "https://neon.tech/pricing",
+      "limits": "Free plan includes a small Postgres database with limited compute; idle projects scale to zero and paid plans add capacity.",
+      "best_for": "Free serverless Postgres for apps",
+      "why_priority": "Provides a real SQL database that scales to zero, so a demo app can stay online without a monthly bill.",
+      "description": "Serverless Postgres with branching, scale-to-zero compute and a free tier suitable for prototypes.",
+      "steps": [
+        "Create a free Neon project and copy the connection string.",
+        "Run the CREATE TABLE statement for your tasks.",
+        "Connect from your app with a Postgres client library.",
+        "Store the connection string in an environment variable."
+      ],
+      "prompt": "Write a SQL table for tasks and a Node.js snippet that inserts and lists tasks using a connection string environment variable."
+    },
+    {
+      "rank": 16,
+      "slug": "cloudflare-pages",
+      "name": "Cloudflare Pages",
+      "group": "backend-host",
+      "free_status": "Free tier",
+      "url": "https://pages.cloudflare.com",
+      "pricing": "https://developers.cloudflare.com/pages/platform/limits/",
+      "limits": "Free plan includes generous builds and bandwidth; paid plans add advanced features and higher limits.",
+      "best_for": "Fast global hosting for static apps",
+      "why_priority": "Publishes a static site to a global network for free, with automatic deploys from a Git repository.",
+      "description": "Git-connected static site hosting with automatic builds, previews and a free subdomain.",
+      "steps": [
+        "Push your project to a GitHub repository.",
+        "In Cloudflare Pages, connect the repository.",
+        "Set the build command and output folder (for example, none and dist).",
+        "Deploy and open the generated pages.dev URL."
+      ],
+      "prompt": "Give me the build command and output directory for a plain HTML/CSS/JS site, and a checklist for deploying it to Cloudflare Pages."
+    },
+    {
+      "rank": 17,
+      "slug": "github-pages",
+      "name": "GitHub Pages",
+      "group": "backend-host",
+      "free_status": "Free",
+      "url": "https://pages.github.com",
+      "pricing": "https://docs.github.com/en/billing/managing-billing-for-github-pages/about-billing-for-github-pages",
+      "limits": "Free for public repositories within GitHub's published usage limits; private site publishing depends on your plan.",
+      "best_for": "Zero-cost hosting for portfolios and demos",
+      "why_priority": "The simplest way for a student to put a project online at a shareable URL with no hosting account at all.",
+      "description": "Free static site hosting directly from a GitHub repository, configured under Settings, Pages.",
+      "steps": [
+        "Push your built files to the main branch of a public repository.",
+        "Open Settings, then Pages in the repository.",
+        "Choose Deploy from a branch, select main and / (root), then Save.",
+        "Wait for deployment and open https://YOU.github.io/REPO/."
+      ],
+      "prompt": "Give me the exact GitHub Pages steps for a static site on the main branch and explain what YOU and REPO mean in the final URL."
+    },
+    {
+      "rank": 18,
+      "slug": "vercel",
+      "name": "Vercel",
+      "group": "backend-host",
+      "free_status": "Free tier",
+      "url": "https://vercel.com",
+      "pricing": "https://vercel.com/pricing",
+      "limits": "Hobby plan is free for non-commercial projects with fair-use limits; commercial use and higher usage need a paid plan.",
+      "best_for": "Deploying front-end apps from Git",
+      "why_priority": "Automatic deploys and preview URLs make it easy to show an AI-built app to someone on the same day.",
+      "description": "A deployment platform for front-end and serverless apps with instant previews from every Git push.",
+      "steps": [
+        "Push your project to GitHub.",
+        "Import the repository in Vercel with the Hobby plan.",
+        "Confirm the framework preset, build command and output directory.",
+        "Deploy and share the generated URL."
+      ],
+      "prompt": "What build command and output directory should I use for a plain HTML/CSS/JS project on Vercel, and how do I add an environment variable?"
+    },
+    {
+      "rank": 19,
+      "slug": "playwright-mcp",
+      "name": "Playwright MCP",
+      "group": "agent-power",
+      "free_status": "Open source",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "pricing": "https://github.com/microsoft/playwright-mcp",
+      "limits": "Free and open source; runs locally and needs no API key when paired with a local model.",
+      "best_for": "Letting an AI control a real browser",
+      "why_priority": "Gives an AI agent real browser control so it can click, type and verify your app instead of guessing.",
+      "description": "A Model Context Protocol server that exposes browser automation through Playwright to AI assistants.",
+      "steps": [
+        "Install Node.js and run npx @playwright/mcp in a terminal.",
+        "Add it as an MCP server in your AI workspace config.",
+        "Ask the assistant to open your local app and check a button.",
+        "Watch the browser actions and approve sensitive steps."
+      ],
+      "prompt": "Open http://localhost:8000, add a task named 'Test', mark it done, refresh, and tell me whether it persisted."
+    },
+    {
+      "rank": 20,
+      "slug": "browser-use",
+      "name": "Browser Use",
+      "group": "agent-power",
+      "free_status": "Open source",
+      "url": "https://browser-use.com",
+      "pricing": "https://browser-use.com",
+      "limits": "Open-source library is free to self-host; the hosted cloud service has paid tiers.",
+      "best_for": "AI agents that complete web tasks",
+      "why_priority": "Automates repetitive browser work such as checking forms and reading dashboards, using an open-source stack.",
+      "description": "An open-source framework that lets AI agents navigate websites and complete multi-step browser tasks.",
+      "steps": [
+        "Install the Python package from the official repository.",
+        "Configure a model provider, including a free or local option.",
+        "Give the agent a concrete goal and a starting URL.",
+        "Review the actions it takes before letting it submit anything."
+      ],
+      "prompt": "Open the demo site, fill the submission form with sample data, and report the confirmation message."
+    },
+    {
+      "rank": 21,
+      "slug": "composio",
+      "name": "Composio",
+      "group": "agent-power",
+      "free_status": "Free tier",
+      "url": "https://composio.dev",
+      "pricing": "https://composio.dev/pricing",
+      "limits": "Free tier includes a limited number of tool calls and integrations; higher usage is paid.",
+      "best_for": "Connecting agents to real apps",
+      "why_priority": "Provides ready-made connections to services like GitHub and Sheets, so an agent can do useful work without custom API code.",
+      "description": "A tool-integration layer that gives AI agents authenticated access to many third-party applications.",
+      "steps": [
+        "Create a free account and choose the integrations you need.",
+        "Connect one service using the documented OAuth flow.",
+        "Add the integration to your agent framework.",
+        "Test with a read-only action before allowing writes."
+      ],
+      "prompt": "List the repositories in my demo account and create a GitHub issue with this title. Ask before writing."
+    },
+    {
+      "rank": 22,
+      "slug": "smithery",
+      "name": "Smithery",
+      "group": "agent-power",
+      "free_status": "Free tier",
+      "url": "https://smithery.ai",
+      "pricing": "https://smithery.ai",
+      "limits": "Browsing and deploying community MCP servers is free; hosted scaling options may be paid.",
+      "best_for": "Finding ready-made MCP servers",
+      "why_priority": "Saves time by showing which MCP servers exist before you write a custom integration.",
+      "description": "A registry and installer for Model Context Protocol servers that can be added to an AI workspace.",
+      "steps": [
+        "Open Smithery and search for the tool you want to connect.",
+        "Read the server's permissions and source before installing.",
+        "Copy the install command into your MCP config.",
+        "Test the connection with a harmless read operation."
+      ],
+      "prompt": "Find an MCP server for GitHub and explain exactly which permissions it requests before I install it."
+    },
+    {
+      "rank": 23,
+      "slug": "crawl4ai",
+      "name": "Crawl4AI",
+      "group": "agent-power",
+      "free_status": "Open source",
+      "url": "https://crawl4ai.com",
+      "pricing": "https://github.com/unclecode/crawl4ai",
+      "limits": "Free and open source; you supply the machine and any model used to process the content.",
+      "best_for": "Turning web pages into clean AI context",
+      "why_priority": "Converts messy web pages into structured text an AI can actually use, without a paid scraping API.",
+      "description": "An open-source crawler that extracts clean Markdown and structured data from websites for LLM pipelines.",
+      "steps": [
+        "Install the Python package from the official repository.",
+        "Run a single-URL crawl on a page you own or a public page.",
+        "Inspect the Markdown output.",
+        "Pass the cleaned result into your AI prompt instead of raw HTML."
+      ],
+      "prompt": "Crawl this public page to Markdown and summarise the main points in five bullets."
+    },
+    {
+      "rank": 24,
+      "slug": "jina-ai-reader",
+      "name": "Jina AI Reader",
+      "group": "agent-power",
+      "free_status": "Free tier",
+      "url": "https://jina.ai/reader",
+      "pricing": "https://jina.ai/pricing",
+      "limits": "Free public reader usage with rate limits; higher volume and API keys are paid.",
+      "best_for": "One URL to clean Markdown, no code",
+      "why_priority": "The quickest way to give an AI the content of a webpage without building a scraper.",
+      "description": "A service that turns a URL into clean, LLM-friendly Markdown by prefixing the URL with a reader endpoint.",
+      "steps": [
+        "Copy a public URL you want the AI to read.",
+        "Prefix it with the Jina Reader endpoint as shown on the official page.",
+        "Open the resulting URL and check the Markdown.",
+        "Paste that text into your AI prompt."
+      ],
+      "prompt": "Read this page with Jina Reader and extract only the steps that involve creating a repository."
+    },
+    {
+      "rank": 25,
+      "slug": "langfuse",
+      "name": "Langfuse",
+      "group": "observe",
+      "free_status": "Open source",
+      "url": "https://langfuse.com",
+      "pricing": "https://langfuse.com/pricing",
+      "limits": "Free self-hosted community edition; the cloud free tier has a monthly event allowance.",
+      "best_for": "Seeing what an AI app is doing",
+      "why_priority": "Traces prompts, costs and failures so a beginner can understand why an AI app behaved strangely.",
+      "description": "Open-source observability for LLM applications: traces, prompt management and evaluation.",
+      "steps": [
+        "Create a free cloud project or self-host with Docker.",
+        "Add the SDK to your app and instrument one call.",
+        "Run the app and open the trace in the dashboard.",
+        "Use the trace to find the prompt that caused a bad result."
+      ],
+      "prompt": "Show me how to instrument one Python function with Langfuse so I can see its prompt and response."
+    },
+    {
+      "rank": 26,
+      "slug": "helicone",
+      "name": "Helicone",
+      "group": "observe",
+      "free_status": "Open source",
+      "url": "https://helicone.ai",
+      "pricing": "https://helicone.ai/pricing",
+      "limits": "Open source for self-hosting; the cloud free tier has a limited monthly request allowance.",
+      "best_for": "Quick LLM logging with one line of code",
+      "why_priority": "Adds logging to an AI app almost instantly, which helps catch broken prompts before presenting a project.",
+      "description": "An open-source LLM observability platform with a simple proxy-based integration.",
+      "steps": [
+        "Create a free account or self-host the open-source version.",
+        "Change your model base URL to the Helicone proxy.",
+        "Run one request and find it in the dashboard.",
+        "Check the prompt, response and latency before debugging."
+      ],
+      "prompt": "Show the exact base URL change needed to log my OpenAI-compatible calls through Helicone."
+    },
+    {
+      "rank": 27,
+      "slug": "tavily",
+      "name": "Tavily",
+      "group": "observe",
+      "free_status": "Free tier",
+      "url": "https://tavily.com",
+      "pricing": "https://tavily.com/pricing",
+      "limits": "Free tier includes a limited number of search credits per month; higher volume is paid.",
+      "best_for": "Giving an agent reliable web search",
+      "why_priority": "Search built for AI agents returns concise, source-backed results that are easy to put into a prompt.",
+      "description": "A search API designed for AI applications, with structured results and a free credit allowance.",
+      "steps": [
+        "Sign up and copy your free API key.",
+        "Try a query in the playground.",
+        "Call the API from your agent and read the structured results.",
+        "Store the key in an environment variable, never in source code."
+      ],
+      "prompt": "Search for current GitHub Pages limits and return three concise results with source URLs."
+    },
+    {
+      "rank": 28,
+      "slug": "reflex",
+      "name": "Reflex",
+      "group": "python-web",
+      "free_status": "Open source",
+      "url": "https://reflex.dev",
+      "pricing": "https://github.com/reflex-dev/reflex",
+      "limits": "Free and open source; hosting your app may involve a separate paid service.",
+      "best_for": "Pure Python web apps with real UI",
+      "why_priority": "Lets a Python learner build a real interactive web app without writing JavaScript.",
+      "description": "An open-source Python framework that compiles your code into a React front end and a Python backend.",
+      "steps": [
+        "Install Reflex with pip from the official docs.",
+        "Create a new project and open the generated app file.",
+        "Add a state variable for tasks and a button to change it.",
+        "Run reflex run and open the local URL."
+      ],
+      "prompt": "Create a simple Reflex app with an input, an Add button and a list of tasks stored in state."
+    },
+    {
+      "rank": 29,
+      "slug": "flet",
+      "name": "Flet",
+      "group": "python-web",
+      "free_status": "Open source",
+      "url": "https://flet.dev",
+      "pricing": "https://github.com/flet-dev/flet",
+      "limits": "Free and open source; optional hosting services have their own pricing.",
+      "best_for": "Python UI that also runs in the browser",
+      "why_priority": "One codebase gives you a desktop and web interface, which is ideal for quickly showing a Python project.",
+      "description": "An open-source Python library for building interactive UIs that can run as a desktop app or in the browser.",
+      "steps": [
+        "Install Flet with pip.",
+        "Write a small script that adds a Text control and a button.",
+        "Run it with flet run to see the desktop window.",
+        "Use the documented option to serve it as a web app."
+      ],
+      "prompt": "Build a Flet app with a text field, an Add button and a list of tasks, using only Python."
+    },
+    {
+      "rank": 30,
+      "slug": "anvil",
+      "name": "Anvil",
+      "group": "python-web",
+      "free_status": "Free tier",
+      "url": "https://anvil.works",
+      "pricing": "https://anvil.works/pricing",
+      "limits": "Free plan includes a limited number of apps and upgrades; private apps and custom domains require paid plans.",
+      "best_for": "Python web apps with a visual designer",
+      "why_priority": "Combines drag-and-drop UI with Python code, so a beginner can build and publish a data app quickly.",
+      "description": "A low-code platform where the front end is designed visually and all logic is written in Python.",
+      "steps": [
+        "Create a free Anvil account and start a new app.",
+        "Drag a text box, a button and a repeating panel onto the form.",
+        "Write the button handler in Python.",
+        "Publish the app on the free subdomain."
+      ],
+      "prompt": "Design an Anvil app with a task input and a button, and write the Python handler that adds the task to a list."
+    }
+  ]
+}

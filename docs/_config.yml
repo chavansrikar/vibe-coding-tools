@@ -1,0 +1,15 @@
+title: Free Vibe Coding AI Tools
+description: >-
+  A beginner-friendly, community-maintained directory of 210 free and open AI tools
+  for building apps: editors, agents, local models, automation and hosting.
+url: https://chavansrikar.github.io
+baseurl: /vibe-coding-tools
+plugins:
+  - jekyll-seo-tag
+markdown: kramdown
+theme: null
+exclude:
+  - tools
+  - categories
+  - priority-tools
+  - ai-tools-extra

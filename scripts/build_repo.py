@@ -860,6 +860,11 @@ with open(os.path.join(ROOT, "LICENSE"), "w", encoding="utf-8") as f:
 with open(os.path.join(ROOT, "data", "tools.json"), "w", encoding="utf-8") as f:
     json.dump({"categories": [{"key": k, "title": v[0], "description": v[1]} for k, v in CATS.items()], "tools": TOOLS}, f, indent=2, ensure_ascii=False)
 
+# Keep both supplementary tracks in sync after the main 155-tool index is written.
+# These scripts run their generation at import time.
+import build_priority  # noqa: F401
+import build_extra  # noqa: F401
+
 # copy generator into repo scripts (with a loader that reads json if present)
 gen_source = open(__file__, "r", encoding="utf-8").read()
 with open(os.path.join(ROOT, "scripts", "build_repo.py"), "w", encoding="utf-8") as f:

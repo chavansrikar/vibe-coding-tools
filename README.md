@@ -2,11 +2,33 @@
 
 > A beginner-friendly, all-in-one directory of **prompt-to-app AI tools** — with a separate guide, install steps, free-tier limits, and advantages for every tool.
 
-**Vibe coding** means describing what you want in plain English and letting AI write the code. This repo collects **155 tools** across **11 categories**.
+**Vibe coding** means describing what you want in plain English and letting AI write the code. This repo collects **210 AI tools** across three tracks: 155 across 11 categories, [Priority 30](docs/PRIORITY-30.md) free building tools, and [25 extra tools](docs/AI-TOOLS-EXTRA.md) for agents, compute and content.
 
 > [!NOTE]
 > Free plans, credits, and limits change frequently. Every guide links to the official pricing page — always verify before relying on a free tier.
 
+<!-- priority-30-start -->
+## Priority 30 — build faster, stay free
+
+A separate, high-priority track of **30 additional free-friendly tools** chosen for efficient building: browser workspaces, free AI reviewers, backends and hosting, agent superpowers, observability and Python-to-web tools. Each has its own guide.
+
+**[Open the Priority 30 guide](docs/PRIORITY-30.md)** — ranked, six stages, recommended stacks.
+
+Together the three tracks cover **210 tools**. The 13-page PDF still covers the original 155.
+
+<!-- priority-30-end -->
+<!-- ai-tools-extra-start -->
+## AI tools extra — 25 more free and open tools
+
+A third track covering autonomous agents, free compute, local models, AI frameworks and content/voice tools. No duplicates with the other tracks.
+
+**[Open the AI tools extra guide](docs/AI-TOOLS-EXTRA.md)** — 25 ranked tools, five groups.
+
+The repo now covers **210 AI tools** across three tracks. The 13-page PDF still documents the original 155.
+
+More: [FAQ](docs/FAQ.md) · [SEO and growth plan](docs/SEO.md) · [llms.txt](llms.txt) · [Code of Conduct](CODE_OF_CONDUCT.md).
+
+<!-- ai-tools-extra-end -->
 ## Download the PDF
 
 [Download the complete 13-page PDF guide](docs/Free_Vibe_Coding_Tools.pdf) — same 155 tools, with free status, key limits, and advantages in a printable reference.

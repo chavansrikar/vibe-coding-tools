@@ -1,0 +1,20 @@
+# Screenshots and scratch captures (may contain auth codes or personal data)
+Screenshot_*.png
+screenshot*.png
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editor / OS
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Local secrets — never commit
+.env
+*.key
+*.token
