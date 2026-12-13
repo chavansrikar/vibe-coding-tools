@@ -4,9 +4,10 @@ set -euo pipefail
 
 REPO="chavansrikar/vibe-coding-tools"
 
+# Note: --add-topic is additive, so existing topics are preserved.
+# Set --homepage only after GitHub Pages is enabled for /docs.
 gh repo edit "$REPO" \
   --description "210 free AI tools for vibe coding — prompt-to-app builders, agents, editors, local models, hosting. Guides, limits, examples." \
-  --homepage "https://chavansrikar.github.io/vibe-coding-tools/" \
   --add-topic "vibe-coding" \
   --add-topic "ai-tools" \
   --add-topic "free-ai-tools" \
