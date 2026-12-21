@@ -501,6 +501,7 @@ tool("Roblox Studio AI", "games", "AI-assisted scripting and creation inside Rob
 tool("Unity Muse", "games", "AI assistant for Unity game development (chat, texture/sprite generation).", "https://unity.com/muse", "Free trial", "Limited free access; full use requires a Unity paid plan.", "Unity development")
 tool("Unity Sentis", "games", "Run neural networks inside Unity games for AI features.", "https://unity.com/sentis", "Free / package", "Available as a package; check licensing for commercial use.", "In-game AI")
 tool("Godot Engine", "games", "Open-source game engine; pair it with any AI chat for code help.", "https://godotengine.org", "Open source", "Completely free and open source, no royalties.", "Learning real game development")
+tool("Seele AI", "games", "Build a playable game from a prompt and adjust its rules and controls in chat.", "https://www.seeles.ai/", "Free credits", "Starter credits and web publishing included. Further edits and project downloads may require a subscription.", "Building a web game to share with testers", pricing="https://www.seeles.ai/upgrade")
 
 # 10. Local models ----------------------------------------------------------
 tool("Ollama", "local-models", "Run open coding models locally with a simple command — the easiest entry to local AI.", "https://ollama.com", "Open source", "Free and open source; you only pay for your hardware/electricity.", "Private, free coding help", install_override=[
