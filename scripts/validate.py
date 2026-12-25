@@ -198,6 +198,34 @@ if os.path.exists(generator) and main_tools:
             "scripts/build_repo.py tool declarations are out of sync with data/tools.json — rerun the generator"
         )
 
+# No orphan guides or README rows that are not backed by data/tools.json.
+main_slugs = {t.get("slug") for t in main_tools}
+if main_slugs:
+    tools_dir = os.path.join(ROOT, "docs", "tools")
+    if os.path.isdir(tools_dir):
+        for fn in sorted(os.listdir(tools_dir)):
+            if fn.endswith(".md") and fn[:-3] not in main_slugs:
+                fail(
+                    f"docs/tools/{fn}: generated guide has no matching entry in data/tools.json"
+                )
+    if os.path.exists(readme_path):
+        for slug in re.findall(r"\[Guide\]\(docs/tools/([a-z0-9-]+)\.md\)", readme):
+            if slug not in main_slugs:
+                fail(
+                    f"README.md: guide 'docs/tools/{slug}.md' has no matching entry in data/tools.json"
+                )
+    for cat in categories:
+        cat_page = os.path.join(ROOT, "docs", "categories", cat + ".md")
+        if os.path.exists(cat_page):
+            cat_text = open(cat_page, encoding="utf-8").read()
+            for slug in re.findall(
+                r"\[Guide\]\(\.\./tools/([a-z0-9-]+)\.md\)", cat_text
+            ):
+                if slug not in main_slugs:
+                    fail(
+                        f"docs/categories/{cat}.md: guide '{slug}' has no matching entry in data/tools.json"
+                    )
+
 # Documentation link consistency (relative links only, no network access).
 for dirpath, dirnames, filenames in os.walk(ROOT):
     dirnames[:] = [
