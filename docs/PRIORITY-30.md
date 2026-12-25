@@ -5,7 +5,7 @@
 > [!NOTE]
 > Free plans, credits and limits change frequently. Every entry links to official pricing — verify before relying on a free tier. 'Free' may mean a free tier, free credits or open source.
 
-**30 tools · 6 stages · 210 tools across three tracks (155 + 30 + 25).**
+**30 tools · 6 stages · 211 tools across three tracks (156 + 30 + 25).**
 
 ## The 30 tools, in priority order
 
@@ -110,7 +110,7 @@ Turn Python code into a shareable web app with little or no front-end work.
 |---|---|
 | 30-minute prototype | Google AI Studio → Glitch → GitHub Pages |
 | App with a real database | Firebase Studio or Google AI Studio → Supabase → Cloudflare Pages |
-| Zero-cost local build | Ollama (from the 155) → Playwright MCP → PocketBase → Flet |
+| Zero-cost local build | Ollama (from the 156) → Playwright MCP → PocketBase → Flet |
 | AI agent that does real work | GitHub Models → Playwright MCP → Composio → Langfuse |
 | Check code before presenting | CodeRabbit → Qodo → Sourcery → Snyk Code |
 | Publish a student project | GitHub Pages or Vercel → GitHub Models → Tavily → Helicone |
@@ -124,6 +124,6 @@ Turn Python code into a shareable web app with little or no front-end work.
 
 ## Relationship to the main directory
 
-The [155-tool directory](../README.md) is the broad reference. This track is a short, opinionated shortlist of **additional** tools chosen for speed and free access. Tools here do not duplicate the 155, and each guide links to the full index.
+The [156-tool directory](../README.md) is the broad reference. This track is a short, opinionated shortlist of **additional** tools chosen for speed and free access. Tools here do not duplicate the 156, and each guide links to the full index.
 
 [← Back to full index](../README.md)

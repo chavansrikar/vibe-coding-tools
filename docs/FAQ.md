@@ -52,6 +52,6 @@ Open an issue with the **Add an AI tool** template, then follow [CONTRIBUTING.md
 
 ## How many tools are in the repo?
 
-210 across three tracks: 155 in the [full directory](../README.md), 30 in [Priority 30](PRIORITY-30.md), and 25 in [AI tools extra](AI-TOOLS-EXTRA.md).
+211 across three tracks: 156 in the [full directory](../README.md), 30 in [Priority 30](PRIORITY-30.md), and 25 in [AI tools extra](AI-TOOLS-EXTRA.md).
 
 [← Back to full index](../README.md)

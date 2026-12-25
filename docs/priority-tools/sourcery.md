@@ -43,4 +43,4 @@ Refactor this function to be simpler and add a short comment explaining what it 
 ## See also
 
 - [All 30 priority tools](../PRIORITY-30.md)
-- [Full 155-tool directory](../../README.md)
+- [Full 156-tool directory](../../README.md)

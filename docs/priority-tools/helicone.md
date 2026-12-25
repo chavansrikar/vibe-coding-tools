@@ -43,4 +43,4 @@ Show the exact base URL change needed to log my OpenAI-compatible calls through 
 ## See also
 
 - [All 30 priority tools](../PRIORITY-30.md)
-- [Full 155-tool directory](../../README.md)
+- [Full 156-tool directory](../../README.md)

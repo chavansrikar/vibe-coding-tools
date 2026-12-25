@@ -4,7 +4,7 @@ Goal: make this repo easy to find, easy to contribute to, and useful enough that
 
 ## 1. Why this repo can rank
 
-- **210 tool pages** with unique descriptions, limits and prompts — strong long-tail coverage.
+- **211 tool pages** with unique descriptions, limits and prompts — strong long-tail coverage.
 - **11 category pages** plus three ranked overview pages for broad queries.
 - A FAQ targeting question-style searches.
 - An `llms.txt` so AI assistants can cite the repo accurately.
@@ -14,10 +14,10 @@ Goal: make this repo easy to find, easy to contribute to, and useful enough that
 
 Set these in the repository settings:
 
-- **Description:** `210 free AI tools for vibe coding — prompt-to-app builders, agents, editors, local models, hosting. Guides, limits, examples.`
+- **Description:** `211 free AI tools for vibe coding — prompt-to-app builders, agents, editors, local models, hosting. Guides, limits, examples.`
 - **Topics (15):** `vibe-coding`, `ai-tools`, `free-ai-tools`, `ai-coding`, `cursor`, `bolt-new`, `lovable`, `github-copilot`, `n8n`, `ollama`, `no-code`, `low-code`, `ai-agents`, `prompt-engineering`, `awesome-list`.
 - **Website:** your GitHub Pages URL once enabled.
-- **Social preview:** use a 1280×640 image with the text `210 Free AI Tools for Vibe Coding` and `github.com/chavansrikar/vibe-coding-tools`.
+- **Social preview:** use a 1280×640 image with the text `211 Free AI Tools for Vibe Coding` and `github.com/chavansrikar/vibe-coding-tools`.
 - **Features:** Issues, Discussions (optional), and the `new tool` label.
 - Pin the repo to your GitHub profile and add a README link from your other repositories.
 
@@ -52,7 +52,7 @@ Keep phrases natural. Never stuff keywords into tool descriptions.
 
 ## 6. Where to share
 
-- **Hacker News:** title `Show HN: A directory of 210 free AI tools for vibe coding`.
+- **Hacker News:** title `Show HN: A directory of 211 free AI tools for vibe coding`.
 - **Reddit:** r/webdev, r/opensource, r/LocalLLaMA, r/learnprogramming — share the specific guide, not just the repo.
 - **Dev.to / Hashnode:** write the contribution tutorial with embedded links.
 - **LinkedIn / X:** one tool per post with its guide link; rotate tracks.
@@ -86,4 +86,4 @@ Track monthly: stars, forks, unique issue authors, merged tool PRs, referrers fr
 
 ## 10. Copy-paste one-liner
 
-> A free, community-maintained directory of 210 AI tools for vibe coding — with individual guides, honest free-tier limits and example prompts. Contributions welcome: https://github.com/chavansrikar/vibe-coding-tools
+> A free, community-maintained directory of 211 AI tools for vibe coding — with individual guides, honest free-tier limits and example prompts. Contributions welcome: https://github.com/chavansrikar/vibe-coding-tools

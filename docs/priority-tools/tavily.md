@@ -43,4 +43,4 @@ Search for current GitHub Pages limits and return three concise results with sou
 ## See also
 
 - [All 30 priority tools](../PRIORITY-30.md)
-- [Full 155-tool directory](../../README.md)
+- [Full 156-tool directory](../../README.md)

@@ -5,7 +5,7 @@
 > [!NOTE]
 > Free tiers and credits change frequently. Every guide links to official pricing — verify before relying on a free tier.
 
-**25 tools · 5 groups · 210 tools across all three tracks.**
+**25 tools · 5 groups · 211 tools across all three tracks.**
 
 ## All 25 tools
 
@@ -91,10 +91,10 @@ Free AI tools for presentations, narration and speech.
 
 ## How this track fits the repo
 
-- [Full 155-tool directory](../README.md) — the broad reference.
+- [Full 156-tool directory](../README.md) — the broad reference.
 - [Priority 30](PRIORITY-30.md) — free tools for efficient building.
 - This track — agents, free compute, local models, frameworks and content tools.
 
-No tool is repeated across the three tracks. Together they cover **210 AI tools** with individual guides and official pricing links.
+No tool is repeated across the three tracks. Together they cover **211 AI tools** with individual guides and official pricing links.
 
 [← Back to full index](../README.md)

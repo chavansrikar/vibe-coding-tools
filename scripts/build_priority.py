@@ -9,7 +9,7 @@ import json
 import os
 import re
 
-ROOT = "/home/srikar/vibe-coding-tools"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 START = "<!-- priority-30-start -->"
 END = "<!-- priority-30-end -->"
 
@@ -21,12 +21,19 @@ with open(os.path.join(ROOT, "data", "tools.json"), encoding="utf-8") as f:
 TOOLS = DATA["tools"]
 GROUPS = DATA["groups"]
 GROUP_TITLES = {g["key"]: g["title"] for g in GROUPS}
+with open(os.path.join(ROOT, "data", "ai_tools_extra.json"), encoding="utf-8") as f:
+    EXTRA = json.load(f)
+N_FULL = len(FULL["tools"])
+N_PRI = len(TOOLS)
+N_EXTRA = len(EXTRA["tools"])
+N_TOTAL = N_FULL + N_PRI + N_EXTRA
+N_TWO_TRACKS = N_FULL + N_PRI
 
 assert len(TOOLS) == 30, f"Expected 30 priority tools, found {len(TOOLS)}"
 slugs = [t["slug"] for t in TOOLS]
 assert len(slugs) == len(set(slugs)), "Duplicate priority slugs"
 existing = {t["slug"] for t in FULL["tools"]}
-assert not (set(slugs) & existing), "Priority tools must be new, not duplicates of the 155"
+assert not (set(slugs) & existing), f"Priority tools must be new, not duplicates of the {N_FULL}"
 
 OUT = os.path.join(ROOT, "docs", "priority-tools")
 os.makedirs(OUT, exist_ok=True)
@@ -80,7 +87,7 @@ for t in TOOLS:
         "## See also",
         "",
         f"- [All 30 priority tools](../PRIORITY-30.md)",
-        "- [Full 155-tool directory](../../README.md)",
+        f"- [Full {N_FULL}-tool directory](../../README.md)",
         "",
     ]
     with open(os.path.join(OUT, t["slug"] + ".md"), "w", encoding="utf-8") as f:
@@ -96,7 +103,7 @@ lines = [
     f"> [!NOTE]",
     f"> {DATA['note']}",
     "",
-    f"**30 tools · {len(GROUPS)} stages · 210 tools across three tracks (155 + 30 + 25).**",
+    f"**{N_PRI} tools · {len(GROUPS)} stages · {N_TOTAL} tools across three tracks ({N_FULL} + {N_PRI} + {N_EXTRA}).**",
     "",
     "## The 30 tools, in priority order",
     "",
@@ -124,7 +131,7 @@ lines += [
     "|---|---|",
     "| 30-minute prototype | Google AI Studio → Glitch → GitHub Pages |",
     "| App with a real database | Firebase Studio or Google AI Studio → Supabase → Cloudflare Pages |",
-    "| Zero-cost local build | Ollama (from the 155) → Playwright MCP → PocketBase → Flet |",
+    f"| Zero-cost local build | Ollama (from the {N_FULL}) → Playwright MCP → PocketBase → Flet |",
     "| AI agent that does real work | GitHub Models → Playwright MCP → Composio → Langfuse |",
     "| Check code before presenting | CodeRabbit → Qodo → Sourcery → Snyk Code |",
     "| Publish a student project | GitHub Pages or Vercel → GitHub Models → Tavily → Helicone |",
@@ -138,9 +145,9 @@ lines += [
     "",
     "## Relationship to the main directory",
     "",
-    "The [155-tool directory](../README.md) is the broad reference. This track is a short, opinionated "
-    "shortlist of **additional** tools chosen for speed and free access. Tools here do not duplicate "
-    "the 155, and each guide links to the full index.",
+    f"The [{N_FULL}-tool directory](../README.md) is the broad reference. This track is a short, opinionated "
+    f"shortlist of **additional** tools chosen for speed and free access. Tools here do not duplicate "
+    f"the {N_FULL}, and each guide links to the full index.",
     "",
     "[← Back to full index](../README.md)",
     "",
@@ -161,8 +168,8 @@ section = (
     "building: browser workspaces, free AI reviewers, backends and hosting, agent superpowers, "
     "observability and Python-to-web tools. Each has its own guide.\n\n"
     "**[Open the Priority 30 guide](docs/PRIORITY-30.md)** — ranked, six stages, recommended stacks.\n\n"
-    "Together the repo now covers **185 tools**: the original 155 across 11 categories, plus this "
-    "separate Priority 30 track. The 13-page PDF still covers the original 155.\n\n"
+    f"Together the repo now covers **{N_TWO_TRACKS} tools**: the original {N_FULL} across 11 categories, plus this "
+    f"separate Priority 30 track. The 13-page PDF still covers the original 155.\n\n"
     + END
 )
 
@@ -174,7 +181,7 @@ else:
 readme = re.sub(
     r"\*\*Vibe coding\*\* means describing what you want in plain English and letting AI write the code\. This repo collects \*\*\d+ tools\*\* across \*\*\d+ categories\*\*\.",
     "**Vibe coding** means describing what you want in plain English and letting AI write the code. "
-    "This repo collects **185 tools**: 155 across 11 categories, plus a separate "
+    f"This repo collects **{N_TWO_TRACKS} tools**: {N_FULL} across 11 categories, plus a separate "
     "[Priority 30](docs/PRIORITY-30.md) track of free tools for efficient building.",
     readme,
 )
@@ -194,7 +201,7 @@ csection = (
     "## The three tracks and where to add a tool\n\n"
     "| Track | Data file | Build command | Generated docs |\n"
     "|---|---|---|---|\n"
-    "| Full directory (155) | `data/tools.json` | `python3 scripts/build_repo.py` | `docs/tools/`, `docs/categories/` |\n"
+    f"| Full directory ({N_FULL}) | `data/tools.json` | `python3 scripts/build_repo.py` | `docs/tools/`, `docs/categories/` |\n"
     "| Priority 30 | `data/priority_tools.json` | `python3 scripts/build_priority.py` | `docs/PRIORITY-30.md`, `docs/priority-tools/` |\n"
     "| AI tools extra (25) | `data/ai_tools_extra.json` | `python3 scripts/build_extra.py` | `docs/AI-TOOLS-EXTRA.md`, `docs/ai-tools-extra/` |\n\n"
     "Priority and extra entries need `rank`, `group`, `why_priority` or `why_added`, `steps` and `prompt` "

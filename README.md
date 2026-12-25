@@ -2,7 +2,7 @@
 
 > A beginner-friendly, all-in-one directory of **prompt-to-app AI tools** — with a separate guide, install steps, free-tier limits, and advantages for every tool.
 
-**Vibe coding** means describing what you want in plain English and letting AI write the code. This repo collects **210 AI tools** across three tracks: 155 across 11 categories, [Priority 30](docs/PRIORITY-30.md) free building tools, and [25 extra tools](docs/AI-TOOLS-EXTRA.md) for agents, compute and content.
+**Vibe coding** means describing what you want in plain English and letting AI write the code. This repo collects **211 AI tools** across three tracks: 156 across 11 categories, [Priority 30](docs/PRIORITY-30.md) free building tools, and [25 extra tools](docs/AI-TOOLS-EXTRA.md) for agents, compute and content.
 
 > [!NOTE]
 > Free plans, credits, and limits change frequently. Every guide links to the official pricing page — always verify before relying on a free tier.
@@ -14,7 +14,7 @@ A separate, high-priority track of **30 additional free-friendly tools** chosen 
 
 **[Open the Priority 30 guide](docs/PRIORITY-30.md)** — ranked, six stages, recommended stacks.
 
-Together the three tracks cover **210 tools**. The 13-page PDF still covers the original 155.
+Together the three tracks cover **211 tools**. The 13-page PDF still covers the original 155.
 
 <!-- priority-30-end -->
 <!-- ai-tools-extra-start -->
@@ -24,7 +24,7 @@ A third track covering autonomous agents, free compute, local models, AI framewo
 
 **[Open the AI tools extra guide](docs/AI-TOOLS-EXTRA.md)** — 25 ranked tools, five groups.
 
-The repo now covers **210 AI tools** across three tracks. The 13-page PDF still documents the original 155.
+The repo now covers **211 AI tools** across three tracks. The 13-page PDF still documents the original 155.
 
 More: [FAQ](docs/FAQ.md) · [SEO and growth plan](docs/SEO.md) · [llms.txt](llms.txt) · [Code of Conduct](CODE_OF_CONDUCT.md).
 
@@ -203,7 +203,7 @@ Then change **one thing at a time**: "make the button blue", "save tasks in the 
 | Unity Muse | Game, 3D & creative builders | Free trial | Unity development | [Guide](docs/tools/unity-muse.md) |
 | Unity Sentis | Game, 3D & creative builders | Free / package | In-game AI | [Guide](docs/tools/unity-sentis.md) |
 | Godot Engine | Game, 3D & creative builders | Open source | Learning real game development | [Guide](docs/tools/godot-engine.md) |
-| Seele AI | Game, 3D & creative builders | Free credits | Building a web game to share with testers | [Guide](docs/tools/seele-ai.md) |
+| Seele AI | Game, 3D & creative builders | Free credits | Prototyping and playtesting a web game with testers | [Guide](docs/tools/seele-ai.md) |
 | Ollama | Local & self-hosted coding models | Open source | Private, free coding help | [Guide](docs/tools/ollama.md) |
 | LM Studio | Local & self-hosted coding models | Free | GUI-based local models | [Guide](docs/tools/lm-studio.md) |
 | GPT4All | Local & self-hosted coding models | Free | Low-spec machines | [Guide](docs/tools/gpt4all.md) |

@@ -3,7 +3,7 @@
 import json
 import os
 
-ROOT = "/home/srikar/vibe-coding-tools"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 START = "<!-- ai-tools-extra-start -->"
 END = "<!-- ai-tools-extra-end -->"
 
@@ -17,6 +17,11 @@ with open(os.path.join(ROOT, "data", "priority_tools.json"), encoding="utf-8") a
 TOOLS = DATA["tools"]
 GROUPS = DATA["groups"]
 TITLES = {g["key"]: g["title"] for g in GROUPS}
+N_FULL = len(FULL["tools"])
+N_PRI = len(PRIORITY["tools"])
+N_EXTRA = len(TOOLS)
+N_TOTAL = N_FULL + N_PRI + N_EXTRA
+N_TWO_TRACKS = N_FULL + N_PRI
 
 assert len(TOOLS) == 25, f"Expected 25 extra tools, found {len(TOOLS)}"
 slugs = [t["slug"] for t in TOOLS]
@@ -89,7 +94,7 @@ lines = [
     "> [!NOTE]",
     f"> {DATA['note']}",
     "",
-    "**25 tools · 5 groups · 210 tools across all three tracks.**",
+    f"**{N_EXTRA} tools · {len(GROUPS)} groups · {N_TOTAL} tools across all three tracks.**",
     "",
     "## All 25 tools",
     "",
@@ -110,11 +115,11 @@ for g in GROUPS:
 lines += [
     "## How this track fits the repo",
     "",
-    "- [Full 155-tool directory](../README.md) — the broad reference.",
+    f"- [Full {N_FULL}-tool directory](../README.md) — the broad reference.",
     "- [Priority 30](PRIORITY-30.md) — free tools for efficient building.",
     "- This track — agents, free compute, local models, frameworks and content tools.",
     "",
-    "No tool is repeated across the three tracks. Together they cover **210 AI tools** "
+    f"No tool is repeated across the three tracks. Together they cover **{N_TOTAL} AI tools** "
     "with individual guides and official pricing links.",
     "",
     "[← Back to full index](../README.md)",
@@ -131,7 +136,7 @@ section = (
     "A third track covering autonomous agents, free compute, local models, AI frameworks and "
     "content/voice tools. No duplicates with the other tracks.\n\n"
     "**[Open the AI tools extra guide](docs/AI-TOOLS-EXTRA.md)** — 25 ranked tools, five groups.\n\n"
-    "The repo now covers **210 AI tools** across three tracks. The 13-page PDF still documents "
+    f"The repo now covers **{N_TOTAL} AI tools** across three tracks. The 13-page PDF still documents "
     "the original 155.\n\n"
     "More: [FAQ](docs/FAQ.md) · [SEO and growth plan](docs/SEO.md) · "
     "[llms.txt](llms.txt) · [Code of Conduct](CODE_OF_CONDUCT.md).\n\n"
@@ -142,16 +147,16 @@ if START in readme and END in readme:
 else:
     readme = readme.replace("\n## Download the PDF", "\n" + section + "\n## Download the PDF", 1)
 readme = readme.replace(
-    "This repo collects **185 tools**: 155 across 11 categories, plus a separate "
+    f"This repo collects **{N_TWO_TRACKS} tools**: {N_FULL} across 11 categories, plus a separate "
     "[Priority 30](docs/PRIORITY-30.md) track of free tools for efficient building.",
-    "This repo collects **210 AI tools** across three tracks: 155 across 11 categories, "
+    f"This repo collects **{N_TOTAL} AI tools** across three tracks: {N_FULL} across 11 categories, "
     "[Priority 30](docs/PRIORITY-30.md) free building tools, and "
-    "[25 extra tools](docs/AI-TOOLS-EXTRA.md) for agents, compute and content.",
+    f"[{N_EXTRA} extra tools](docs/AI-TOOLS-EXTRA.md) for agents, compute and content.",
 )
 readme = readme.replace(
-    "Together the repo now covers **185 tools**: the original 155 across 11 categories, plus this "
+    f"Together the repo now covers **{N_TWO_TRACKS} tools**: the original {N_FULL} across 11 categories, plus this "
     "separate Priority 30 track. The 13-page PDF still covers the original 155.",
-    "Together the three tracks cover **210 tools**. The 13-page PDF still covers the original 155.",
+    f"Together the three tracks cover **{N_TOTAL} tools**. The 13-page PDF still covers the original 155.",
 )
 open(path, "w", encoding="utf-8").write(readme)
 
