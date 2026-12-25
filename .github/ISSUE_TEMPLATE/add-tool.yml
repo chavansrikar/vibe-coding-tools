@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for helping the directory grow. Please check the existing 210 tools first.
+        Thanks for helping the directory grow. Please check the existing 211 tools first.
         We avoid duplicates and we never publish exact prices.
   - type: dropdown
     id: track
