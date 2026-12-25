@@ -57,7 +57,7 @@ Then change **one thing at a time**: "make the button blue", "save tasks in the 
 - [No-code & low-code app builders](docs/categories/no-code.md) — 18 tools. Visual builders with AI assistance — little or no hand-written code.
 - [Workflow & automation builders](docs/categories/automation.md) — 9 tools. Describe automations in plain language and connect your apps.
 - [AI-app / agent builders](docs/categories/ai-agents.md) — 12 tools. Frameworks and visual tools for building apps powered by LLMs.
-- [Game, 3D & creative builders](docs/categories/games.md) — 9 tools. Generate games, worlds, and game art from prompts.
+- [Game, 3D & creative builders](docs/categories/games.md) — 10 tools. Generate games, worlds, and game art from prompts.
 - [Local & self-hosted coding models](docs/categories/local-models.md) — 9 tools. Run coding models on your own machine — private and free.
 - [Learn while you vibe](docs/categories/learn.md) — 8 tools. Free structured resources to understand what the AI is writing.
 
@@ -203,6 +203,7 @@ Then change **one thing at a time**: "make the button blue", "save tasks in the 
 | Unity Muse | Game, 3D & creative builders | Free trial | Unity development | [Guide](docs/tools/unity-muse.md) |
 | Unity Sentis | Game, 3D & creative builders | Free / package | In-game AI | [Guide](docs/tools/unity-sentis.md) |
 | Godot Engine | Game, 3D & creative builders | Open source | Learning real game development | [Guide](docs/tools/godot-engine.md) |
+| Seele AI | Game, 3D & creative builders | Free credits | Building a web game to share with testers | [Guide](docs/tools/seele-ai.md) |
 | Ollama | Local & self-hosted coding models | Open source | Private, free coding help | [Guide](docs/tools/ollama.md) |
 | LM Studio | Local & self-hosted coding models | Free | GUI-based local models | [Guide](docs/tools/lm-studio.md) |
 | GPT4All | Local & self-hosted coding models | Free | Low-spec machines | [Guide](docs/tools/gpt4all.md) |
