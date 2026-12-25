@@ -43,4 +43,4 @@ Write the Appwrite JavaScript to create a document in a tasks collection and lis
 ## See also
 
 - [All 30 priority tools](../PRIORITY-30.md)
-- [Full 155-tool directory](../../README.md)
+- [Full 156-tool directory](../../README.md)

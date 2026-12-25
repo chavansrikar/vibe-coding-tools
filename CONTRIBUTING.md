@@ -22,7 +22,7 @@ Thanks for helping improve this list!
 
 | Track | Data file | Build command | Generated docs |
 |---|---|---|---|
-| Full directory (155) | `data/tools.json` | `python3 scripts/build_repo.py` | `docs/tools/`, `docs/categories/` |
+| Full directory (156) | `data/tools.json` | `python3 scripts/build_repo.py` | `docs/tools/`, `docs/categories/` |
 | Priority 30 | `data/priority_tools.json` | `python3 scripts/build_priority.py` | `docs/PRIORITY-30.md`, `docs/priority-tools/` |
 | AI tools extra (25) | `data/ai_tools_extra.json` | `python3 scripts/build_extra.py` | `docs/AI-TOOLS-EXTRA.md`, `docs/ai-tools-extra/` |
 

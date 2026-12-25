@@ -43,4 +43,4 @@ Give me the exact GitHub Pages steps for a static site on the main branch and ex
 ## See also
 
 - [All 30 priority tools](../PRIORITY-30.md)
-- [Full 155-tool directory](../../README.md)
+- [Full 156-tool directory](../../README.md)

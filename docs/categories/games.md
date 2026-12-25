@@ -15,6 +15,6 @@ Generate games, worlds, and game art from prompts.
 | Unity Muse | Free trial | Unity development | [Guide](../tools/unity-muse.md) |
 | Unity Sentis | Free / package | In-game AI | [Guide](../tools/unity-sentis.md) |
 | Godot Engine | Open source | Learning real game development | [Guide](../tools/godot-engine.md) |
-| Seele AI | Free credits | Building a web game to share with testers | [Guide](../tools/seele-ai.md) |
+| Seele AI | Free credits | Prototyping and playtesting a web game with testers | [Guide](../tools/seele-ai.md) |
 
 [← Back to full index](../../README.md)

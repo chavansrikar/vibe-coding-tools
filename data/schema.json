@@ -24,7 +24,8 @@
     "why_added": {"type": "string", "minLength": 10},
     "steps": {"type": "array", "items": {"type": "string"}, "minItems": 3},
     "prompt": {"type": "string", "minLength": 10},
-    "install_override": {"type": "array", "items": {"type": "string"}}
+    "install_override": {"type": "array", "items": {"type": "string"}},
+    "affiliation": {"type": "string", "minLength": 10, "description": "Optional disclosure when a contributor works on the listed product"}
   },
   "additionalProperties": true
 }

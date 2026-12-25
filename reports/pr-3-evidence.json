@@ -1,0 +1,262 @@
+{
+  "audit": {
+    "repository": "https://github.com/chavansrikar/vibe-coding-tools",
+    "pr": 3,
+    "pr_title": "Add Seele AI to Game, 3D & creative builders",
+    "contributor": "AleksChen",
+    "head_commit": "e3b308eabfb903ecc596b1f683885ecee3fca15a",
+    "merge_commit": "97b283b69aa8a98ff7af52d46dccb2ba76dd4d4c",
+    "workflow": "Validate tool data",
+    "workflow_run_id": 50771381827,
+    "branch": "audit/pr-3-seele-ai",
+    "date": "2026-12-25",
+    "evidence_legend": {
+      "verified": "Directly observed in git, GitHub API, CI logs, or executed locally",
+      "verified_vendor_claim": "Stated on an official Seele domain; not independently benchmarked",
+      "unverified_vendor_marketing": "Marketing/statistical claim on official site; not independently verified",
+      "reproduced": "Failure reproduced locally by simulating runner filesystem path"
+    }
+  },
+  "findings": [
+    {
+      "id": "F-01",
+      "description": "Exact CI failure: three data files reported missing; process exited with code 1",
+      "source": "https://github.com/chavansrikar/vibe-coding-tools/actions/runs/50771381827",
+      "location": "Job 159902834054, step 4 'Validate all tracks', 2026-12-25T04:37:47Z",
+      "evidence": "FAILED with 3 error(s): - missing file: data/tools.json - missing file: data/priority_tools.json - missing file: data/ai_tools_extra.json ##[error]Process completed with exit code 1.",
+      "verification_status": "verified",
+      "severity": "high",
+      "recommended_action": "Use a portable project root derived from __file__ (implemented)."
+    },
+    {
+      "id": "F-02",
+      "description": "Root cause: hardcoded author-local absolute path in validator",
+      "source": "scripts/validate.py @ 33b257a",
+      "location": "line 8; also used at lines 26-29 and exit at 72-76",
+      "evidence": "ROOT = \"/home/srikar/vibe-coding-tools\"",
+      "verification_status": "verified",
+      "severity": "high",
+      "recommended_action": "Replace with os.path.dirname(os.path.dirname(os.path.abspath(__file__))) (implemented)."
+    },
+    {
+      "id": "F-03",
+      "description": "Same hardcoded path exists in all three generator scripts, blocking portable builds and forks",
+      "source": "scripts/build_repo.py, scripts/build_priority.py, scripts/build_extra.py @ 97b283b",
+      "location": "build_repo.py:9, build_priority.py:12, build_extra.py:6",
+      "evidence": "ROOT = \"/home/srikar/vibe-coding-tools\" in each file",
+      "verification_status": "verified",
+      "severity": "high",
+      "recommended_action": "Derive ROOT from __file__ in all four scripts (implemented)."
+    },
+    {
+      "id": "F-04",
+      "description": "CI failure reproduced locally by simulating the GitHub runner checkout path",
+      "source": "/tmp/opencode/ci-sim/vibe-coding-tools (local reproduction)",
+      "location": "scripts/validate.py executed with ROOT='/home/runner/work/vibe-coding-tools/vibe-coding-tools'",
+      "evidence": "FAILED with 3 error(s): missing file: data/tools.json, data/priority_tools.json, data/ai_tools_extra.json; exit=1",
+      "verification_status": "reproduced",
+      "severity": "high",
+      "recommended_action": "Confirms F-02 is the exact cause; no contributor content involved."
+    },
+    {
+      "id": "F-05",
+      "description": "Validator passes in an independent checkout after the portability fix",
+      "source": "/tmp/opencode/ci-sim-fixed/vibe-coding-tools",
+      "location": "python3 scripts/validate.py",
+      "evidence": "PASS: 211 tools across 3 tracks, no duplicate slugs or names, ranks, guides, counts and links valid; exit=0",
+      "verification_status": "verified",
+      "severity": "info",
+      "recommended_action": "Keep portable ROOT and add cross-directory test to CI if desired."
+    },
+    {
+      "id": "F-06",
+      "description": "Contributor disclosed affiliation and worked around the hardcoded root locally",
+      "source": "https://github.com/chavansrikar/vibe-coding-tools/pull/3",
+      "location": "PR body",
+      "evidence": "\"I work on Seele AI.\" / \"I used a local working directory for the scripts' hardcoded root during validation and kept the upstream paths in the patch.\" / \"python3 scripts/validate.py passed for 211 tools across three tracks.\"",
+      "verification_status": "verified",
+      "severity": "info",
+      "recommended_action": "Accept contribution; add optional affiliation disclosure field for product-affiliated entries (implemented)."
+    },
+    {
+      "id": "F-07",
+      "description": "Contributor modified generator correctly with one declarative tool() call, no special case",
+      "source": "scripts/build_repo.py @ e3b308e",
+      "location": "line 504",
+      "evidence": "tool(\"Seele AI\", \"games\", \"Build a playable game from a prompt and adjust its rules and controls in chat.\", \"https://www.seeles.ai/\", \"Free credits\", \"Starter credits and web publishing included. Further edits and project downloads may require a subscription.\", \"Building a web game to share with testers\", pricing=\"https://www.seeles.ai/upgrade\")",
+      "verification_status": "verified",
+      "severity": "info",
+      "recommended_action": "No generator rollback needed; generator idempotency verified."
+    },
+    {
+      "id": "F-08",
+      "description": "All five PR files follow repository conventions; 79 insertions, 2 deletions",
+      "source": "git show --stat e3b308e",
+      "location": "README.md, data/tools.json, docs/categories/games.md, docs/tools/seele-ai.md, scripts/build_repo.py",
+      "evidence": "5 files changed, 79 insertions(+), 2 deletions(-)",
+      "verification_status": "verified",
+      "severity": "info",
+      "recommended_action": "Keep all generated artifacts in sync with the generator."
+    },
+    {
+      "id": "F-09",
+      "description": "AleksChen IS attributed in Git history and GitHub Contributors API",
+      "source": "https://api.github.com/repos/chavansrikar/vibe-coding-tools/contributors",
+      "location": "git show --format=fuller e3b308e; git shortlog -sne; Contributors API",
+      "evidence": "Author: AleksChen <65015793+AleksChen@users.noreply.github.com>; API: {\"contributions\":1,\"login\":\"AleksChen\",\"type\":\"User\"}",
+      "verification_status": "verified",
+      "severity": "info",
+      "recommended_action": "Add contributor disclosure to the guide (implemented) and consider CONTRIBUTORS.md / Co-authored-by in merge commits."
+    },
+    {
+      "id": "F-10",
+      "description": "Name does not appear in top-level history or docs because merge commit is authored by maintainer and repo has no credits section",
+      "source": "git show --format=fuller 97b283b; docs/SEO.md:70",
+      "location": "merge commit header; README.md; docs/SEO.md line 70",
+      "evidence": "Merge commit Author: chavan srikar <chavansrikar@gmail.com>, Commit: GitHub <noreply@github.com>; docs/SEO.md: '- Recognise contributors in a CONTRIBUTORS.md section generated from Git history (optional).'",
+      "verification_status": "verified",
+      "severity": "low",
+      "recommended_action": "Render affiliation in Seele guide (implemented); optionally generate CONTRIBUTORS.md and include Co-authored-by in future merges."
+    },
+    {
+      "id": "F-11",
+      "description": "Seele AI is a proprietary AI game maker for indie developers and small studios, not open source",
+      "source": "https://www.seeles.ai/",
+      "location": "FAQ, homepage, JSON-LD Organization",
+      "evidence": "\"Seele is an AI game maker for indie developers and small studios.\"; \"eva01 Open-source soon\"; SEELE Technology Limited",
+      "verification_status": "verified_vendor_claim",
+      "severity": "info",
+      "recommended_action": "Document as proprietary; do not label open source."
+    },
+    {
+      "id": "F-12",
+      "description": "Prompt/image-to-game, 3D assets, browser playtesting and conversational editing advertised",
+      "source": "https://www.seeles.ai/",
+      "location": "Sections 'Make a game with AI', 'Playable on generation', 'Images and sketches become games', 'Edit your game by chatting'",
+      "evidence": "\"Code, models, audio and levels in one go — playtest right in the browser\"; \"Upload concept art, a sketch or a screenshot — the agent builds a playable level\"; \"Say what to change; the agent finds the code and assets and applies it in seconds.\"",
+      "verification_status": "verified_vendor_claim",
+      "severity": "info",
+      "recommended_action": "Reflect accurately in guide (implemented); note no hands-on benchmark performed."
+    },
+    {
+      "id": "F-13",
+      "description": "Unity, Unreal, Godot, Three.js advertised; plan availability inconsistent across official pages",
+      "source": "https://www.seeles.ai/upgrade; https://www.seeles.ai/solutions/indie; https://www.seeles.ai/features/api",
+      "location": "Upgrade comparison table ('Game creation'); indie FAQ Q·03/Q·04/Q·06; API page OUTPUT",
+      "evidence": "Upgrade: 'Three.js / Unity / Godot generation Included' on Free, 'Unreal game generation —Not included—' on Free, 'Project downloads —Not included—' on Free; indie FAQ: 'affordable Pro plans add faster models and Unity export'",
+      "verification_status": "verified_vendor_claim",
+      "severity": "medium",
+      "recommended_action": "Use conservative wording and link pricing page (implemented)."
+    },
+    {
+      "id": "F-14",
+      "description": "Free tier: 360 Koins on sign-up, no credit card, Seele03-Flash, basic browser games; no project downloads or parallel tasks",
+      "source": "https://www.seeles.ai/upgrade",
+      "location": "Compare plans, Free $0 column",
+      "evidence": "Free $0 360 Koins on sign-in; Seele03-Flash Included; Playable games from text or images: Basic; Live preview: Limited; 3D model generation: Limited; Workspace cloud storage 5GB; Canvas history 7 days; Web publishing and community Remix: Included; Project downloads: —Not included—",
+      "verification_status": "verified_vendor_claim",
+      "severity": "info",
+      "recommended_action": "Describe qualitatively in guide with explicit paid gates (implemented)."
+    },
+    {
+      "id": "F-15",
+      "description": "Contributor's 'may require a subscription' understated paid requirements for project downloads and commercial use",
+      "source": "data/tools.json @ e3b308e; https://www.seeles.ai/upgrade; https://www.seeles.ai/terms-of-service",
+      "location": "PR tools.json line 1672; upgrade FAQ 'Which plan includes commercial use?'; Terms §4.2(a)",
+      "evidence": "PR: 'Further edits and project downloads may require a subscription.' Official: 'Project downloads —Not included— [Free] / Included [Standard+]'; 'Commercial use starts with Pro. With an active Pro or Ultra subscription, you can publish, sell, advertise in...'",
+      "verification_status": "verified",
+      "severity": "medium",
+      "recommended_action": "Correct limits and cons in guide (implemented)."
+    },
+    {
+      "id": "F-16",
+      "description": "Users retain ownership; commercial use requires active Pro+; Terms include model-training licence with email opt-out",
+      "source": "https://www.seeles.ai/terms-of-service",
+      "location": "Sections 4.2, 8.1, 8.2, 8.3(c), 11.3(b); updated 2026-11-26",
+      "evidence": "\"You own the output generated by the AI in response to Your Content\"; \"An active paid subscription at the Pro tier or above constitutes the authorization...\"; \"Use Your Content and User Content to train, fine-tune, evaluate, and otherwise improve... You may opt out... by emailing support@seeles.ai\"",
+      "verification_status": "verified",
+      "severity": "medium",
+      "recommended_action": "Surface ownership, commercial gate and training opt-out in guide limitations (implemented)."
+    },
+    {
+      "id": "F-17",
+      "description": "Account and geographic restrictions: 13+, parental consent under 18, no mainland China, one signed-in device, no export watermark",
+      "source": "https://www.seeles.ai/terms-of-service; https://www.seeles.ai/upgrade",
+      "location": "Terms §§1.1, 4.4; upgrade Billing FAQ",
+      "evidence": "\"Users must be at least 13 years old\"; \"The Services are not available in mainland China\"; \"an account can be signed in on one device at a time\"; \"Seele doesn't add a watermark to exported games on any plan\"",
+      "verification_status": "verified",
+      "severity": "low",
+      "recommended_action": "Mention key restrictions in guide (implemented)."
+    },
+    {
+      "id": "F-18",
+      "description": "Seele API is REST/MCP, asynchronous, and billed separately on every plan",
+      "source": "https://www.seeles.ai/features/api; https://www.seeles.ai/upgrade",
+      "location": "API page FAQs Q·01-Q·04; upgrade 'Seele API / OpenAPI' row",
+      "evidence": "\"Seele API / OpenAPI Billed separately\"; REST POST /v2/api/jobs, hosted MCP https://openapi.seeles.ai/mcp, 'asynchronous', cloud generation 2-30 minutes",
+      "verification_status": "verified_vendor_claim",
+      "severity": "info",
+      "recommended_action": "State API billing in guide limits (implemented)."
+    },
+    {
+      "id": "F-19",
+      "description": "Marketing statistics ('3M+ creators', '4.7/5 Trustpilot', partner logos) are unverified vendor claims",
+      "source": "https://www.seeles.ai/",
+      "location": "Community section and partner logos",
+      "evidence": "\"3M+ Creators building\"; \"Trustpilot 4.7 / 5\"",
+      "verification_status": "unverified_vendor_marketing",
+      "severity": "info",
+      "recommended_action": "Do not repeat in repository guide."
+    },
+    {
+      "id": "F-20",
+      "description": "Authoritative tool count is 211 (156 + 30 + 25); repository description and README said 210",
+      "source": "data/tools.json, data/priority_tools.json, data/ai_tools_extra.json; https://api.github.com/repos/chavansrikar/vibe-coding-tools",
+      "location": "README.md:5,17,27; llms.txt:3,9; docs/FAQ.md:55; docs/SEO.md; repo description",
+      "evidence": "156 + 30 + 25 = 211; validator: 'PASS: 211 tools across 3 tracks'; README previously '210 AI tools ... 155 across 11 categories'; repo description '210 free AI tools'",
+      "verification_status": "verified",
+      "severity": "medium",
+      "recommended_action": "Dynamic counts in generators and updated static docs (implemented); maintainer to update GitHub repo description to 211 (not changed per audit restriction §13)."
+    },
+    {
+      "id": "F-21",
+      "description": "Validator did not check main-track guides, category counts, README totals, internal links or generator sync",
+      "source": "scripts/validate.py @ 97b283b",
+      "location": "lines 61-70 (checks only priority/extra guides)",
+      "evidence": "guide_dir = os.path.join(ROOT, 'docs', 'priority-tools' if label == 'priority_tools.json' else 'ai-tools-extra')",
+      "verification_status": "verified",
+      "severity": "medium",
+      "recommended_action": "Added checks for all three tracks, categories, README totals, links and generator sync without network dependencies (implemented)."
+    },
+    {
+      "id": "F-22",
+      "description": "Workflow push trigger targets 'main' but default branch is 'master'; Actions pinned to Node 20 runtimes",
+      "source": ".github/workflows/validate.yml @ 97b283b",
+      "location": "lines 5, 12-13",
+      "evidence": "branches: [main]; actions/checkout@v4; actions/setup-python@v5; CI annotation: 'Node.js 20 is deprecated... forced to run on Node.js 24'",
+      "verification_status": "verified",
+      "severity": "medium",
+      "recommended_action": "Update to branches: [main, master], actions/checkout@v5, actions/setup-python@v6 (node24 per Context7 docs; implemented)."
+    },
+    {
+      "id": "F-23",
+      "description": "Two shared product-family URLs and three pre-existing free_status enum deviations are non-blocking warnings",
+      "source": "data/tools.json; data/schema.json",
+      "location": "tools.json[6] Softgen, [77] Hostinger AI Builder, [137] Unity Sentis; shared urls Lovable/Lovable Spark, GitHub Copilot/Copilot Workspace",
+      "evidence": "Validator warnings: free_status 'Free trial credits', 'Paid bundle', 'Free / package' outside schema enum; duplicate URLs are intentional product-family pages",
+      "verification_status": "verified",
+      "severity": "low",
+      "recommended_action": "Emit as warnings only; leave unrelated tools unchanged (implemented)."
+    },
+    {
+      "id": "F-24",
+      "description": "Generator is idempotent and preserves Seele AI across rebuilds; no broken internal links; no secrets in diff",
+      "source": "Local test execution on audit/pr-3-seele-ai",
+      "location": "python3 scripts/build_repo.py (x2), SHA-256 file hash comparison, link check, secret-pattern scan",
+      "evidence": "IDEMPOTENT: no file hashes changed; broken internal links: 0; secret-pattern hits: [] across 46 changed files; git diff --check clean",
+      "verification_status": "verified",
+      "severity": "info",
+      "recommended_action": "No action required."
+    }
+  ]
+}

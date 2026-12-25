@@ -1,12 +1,12 @@
 # Vibe Coding Tools
 
-> A beginner-friendly, community-maintained directory of 210 free and open AI tools for building apps: prompt-to-app builders, AI editors, terminal agents, automation, local models, free hosting and learning resources. Every tool has an individual guide with official links and qualitative free-tier limits.
+> A beginner-friendly, community-maintained directory of 211 free and open AI tools for building apps: prompt-to-app builders, AI editors, terminal agents, automation, local models, free hosting and learning resources. Every tool has an individual guide with official links and qualitative free-tier limits.
 
 This file follows the llms.txt convention so AI assistants and crawlers can understand the repository quickly.
 
 ## Primary documents
 
-- [README — full directory and quick start](README.md): 155 tools, 11 categories, quick start and example prompts.
+- [README — full directory and quick start](README.md): 156 tools, 11 categories, quick start and example prompts.
 - [Priority 30 — free tools for efficient building](docs/PRIORITY-30.md): 30 ranked additional tools in six stages.
 - [AI tools extra — 25 more free and open tools](docs/AI-TOOLS-EXTRA.md): agents, free compute, local models, frameworks and content tools.
 - [Beginner walkthrough](docs/beginner-walkthrough.md): first app in six steps.

@@ -43,4 +43,4 @@ List the repositories in my demo account and create a GitHub issue with this tit
 ## See also
 
 - [All 30 priority tools](../PRIORITY-30.md)
-- [Full 155-tool directory](../../README.md)
+- [Full 156-tool directory](../../README.md)
