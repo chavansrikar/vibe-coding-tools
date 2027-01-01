@@ -128,6 +128,7 @@ Then change **one thing at a time**: "make the button blue", "save tasks in the 
 | Poe | General AI chat (code with prompts) | Free tier | Trying multiple AIs | [Guide](docs/tools/poe.md) |
 | HuggingFace Chat | General AI chat (code with prompts) | Free tier | Experimenting with open models | [Guide](docs/tools/huggingface-chat.md) |
 | Phind | General AI chat (code with prompts) | Free tier | Developer Q&A | [Guide](docs/tools/phind.md) |
+| Seb AI | General AI chat (code with prompts) | Free tier | Free AI chat, no sign-up; S1 Mini/S1/S1 Pro/S2/Coder/S3 free, S4/S4.1 premium, API, tools and reasoning | [Guide](docs/tools/seb-ai.md) |
 | v0 | UI, website & design generators | Free tier | Generating React components | [Guide](docs/tools/v0.md) |
 | Framer AI | UI, website & design generators | Free tier | Beautiful marketing sites | [Guide](docs/tools/framer-ai.md) |
 | Uizard | UI, website & design generators | Free tier | App mockups without design skills | [Guide](docs/tools/uizard.md) |
