@@ -294,6 +294,38 @@ tool("Adalo", "all-in-one", "No-code mobile and web app builder with AI features
 tool("Thunkable", "all-in-one", "Drag-and-drop mobile app builder with AI assistance.", "https://thunkable.com", "Free tier", "Free tier limits projects and builds.", "Learning mobile app logic")
 tool("AppInventor (MIT)", "all-in-one", "Free visual block-based Android app builder from MIT — ideal for absolute beginners.", "https://appinventor.mit.edu", "Free", "Completely free for educational and personal use.", "Kids and first-time builders")
 tool("SAP Build Apps (AppGyver)", "all-in-one", "Enterprise-grade no-code app builder with a free starter tier.", "https://build.sap.com", "Free starter", "Free starter tier; advanced enterprise features require paid plans.", "Business no-code apps")
+tool(
+    "ArtiGram",
+    "all-in-one",
+    "Community for publishing, running and remixing single-page artifacts made with Claude, ChatGPT and other AI assistants.",
+    "https://artigram.cafeboon.com",
+    "Free",
+    "Free to browse, run and remix posts without an account. Posting needs a free account (Google or Microsoft sign-in). Posts are single-page HTML, React, SVG, Markdown or Mermaid artifacts up to 16 MB, sandboxed on a separate domain; no backend hosting.",
+    "Sharing a vibe-coded page with a link",
+    pricing="https://artigram.cafeboon.com/about",
+    affiliation="Submitted by SebastiaanBoon via issue #1, who disclosed they built ArtiGram.",
+    pros=[
+        "Browse, run and remix artifacts in the browser — no downloads or account needed to try them.",
+        "Publish single-page HTML, React, SVG, Markdown or Mermaid artifacts up to 16 MB.",
+        "Post from Claude or ChatGPT via the MCP connector, or paste code / upload a file.",
+        "Updating a post keeps the same link, votes and comments; remixes link back to the original.",
+        "Artifacts run in an isolated sandbox on a separate domain, and posts/comments can be reported.",
+    ],
+    cons=[
+        "It is a sharing community, not a builder — you create the artifact in your AI assistant or editor first.",
+        "Single-page only: no backend, database or server-side code.",
+        "Posting requires a free account with Google or Microsoft sign-in.",
+        "Public, user-generated feed; run untrusted artifacts at your own judgement.",
+    ],
+    install_override=[
+        "Create a single-page artifact with Claude, ChatGPT or another assistant.",
+        "Open https://artigram.cafeboon.com and browse the feed — trying posts needs no account.",
+        "To post, sign in with Google or Microsoft and pick a community such as a/tools or a/games.",
+        "Paste the code, upload a file, or connect Claude/ChatGPT through the MCP connector at /connect.",
+        "Share the public link; later updates keep the same link and remixes link back to your post.",
+    ],
+    prompt="Build a single-page flashcard app for learning JavaScript basics. Keep everything in one self-contained HTML file so I can post it on ArtiGram.",
+)
 
 # 2. AI editors -------------------------------------------------------------
 tool("Cursor", "ai-editors", "AI-first VS Code-style editor with chat, inline edits, and agents that work across your codebase.", "https://www.cursor.com", "Free tier", "Free tier includes a limited number of fast requests; Pro unlocks more.", "Learning to code with AI help")

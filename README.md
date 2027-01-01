@@ -2,7 +2,7 @@
 
 > A beginner-friendly, all-in-one directory of **prompt-to-app AI tools** — with a separate guide, install steps, free-tier limits, and advantages for every tool.
 
-**Vibe coding** means describing what you want in plain English and letting AI write the code. This repo collects **211 AI tools** across three tracks: 156 across 11 categories, [Priority 30](docs/PRIORITY-30.md) free building tools, and [25 extra tools](docs/AI-TOOLS-EXTRA.md) for agents, compute and content.
+**Vibe coding** means describing what you want in plain English and letting AI write the code. This repo collects **212 AI tools** across three tracks: 157 across 11 categories, [Priority 30](docs/PRIORITY-30.md) free building tools, and [25 extra tools](docs/AI-TOOLS-EXTRA.md) for agents, compute and content.
 
 > [!NOTE]
 > Free plans, credits, and limits change frequently. Every guide links to the official pricing page — always verify before relying on a free tier.
@@ -14,7 +14,7 @@ A separate, high-priority track of **30 additional free-friendly tools** chosen 
 
 **[Open the Priority 30 guide](docs/PRIORITY-30.md)** — ranked, six stages, recommended stacks.
 
-Together the three tracks cover **211 tools**. The 13-page PDF still covers the original 155.
+Together the three tracks cover **212 tools**. The 13-page PDF still covers the original 155.
 
 <!-- priority-30-end -->
 <!-- ai-tools-extra-start -->
@@ -24,7 +24,7 @@ A third track covering autonomous agents, free compute, local models, AI framewo
 
 **[Open the AI tools extra guide](docs/AI-TOOLS-EXTRA.md)** — 25 ranked tools, five groups.
 
-The repo now covers **211 AI tools** across three tracks. The 13-page PDF still documents the original 155.
+The repo now covers **212 AI tools** across three tracks. The 13-page PDF still documents the original 155.
 
 More: [FAQ](docs/FAQ.md) · [SEO and growth plan](docs/SEO.md) · [llms.txt](llms.txt) · [Code of Conduct](CODE_OF_CONDUCT.md).
 
@@ -49,7 +49,7 @@ Then change **one thing at a time**: "make the button blue", "save tasks in the 
 
 ## Categories
 
-- [All-in-one prompt → app builders](docs/categories/all-in-one.md) — 19 tools. Build a complete app from a single prompt — best first stop for beginners.
+- [All-in-one prompt → app builders](docs/categories/all-in-one.md) — 20 tools. Build a complete app from a single prompt — best first stop for beginners.
 - [AI code editors & IDEs](docs/categories/ai-editors.md) — 18 tools. Editors with built-in AI chat and agents that work on real project files.
 - [Terminal / CLI AI agents](docs/categories/cli-agents.md) — 14 tools. Command-line agents that can read, write, and run code across a whole project.
 - [General AI chat (code with prompts)](docs/categories/ai-chat.md) — 12 tools. Zero-setup chat assistants for generating code and understanding errors.
@@ -84,6 +84,7 @@ Then change **one thing at a time**: "make the button blue", "save tasks in the 
 | Thunkable | All-in-one prompt → app builders | Free tier | Learning mobile app logic | [Guide](docs/tools/thunkable.md) |
 | AppInventor (MIT) | All-in-one prompt → app builders | Free | Kids and first-time builders | [Guide](docs/tools/appinventor-mit.md) |
 | SAP Build Apps (AppGyver) | All-in-one prompt → app builders | Free starter | Business no-code apps | [Guide](docs/tools/sap-build-apps-appgyver.md) |
+| ArtiGram | All-in-one prompt → app builders | Free | Sharing a vibe-coded page with a link | [Guide](docs/tools/artigram.md) |
 | Cursor | AI code editors & IDEs | Free tier | Learning to code with AI help | [Guide](docs/tools/cursor.md) |
 | Windsurf | AI code editors & IDEs | Free tier | Multi-file AI editing | [Guide](docs/tools/windsurf.md) |
 | Trae | AI code editors & IDEs | Free | Free Cursor alternative | [Guide](docs/tools/trae.md) |

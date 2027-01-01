@@ -6,14 +6,14 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for helping the directory grow. Please check the existing 211 tools first.
+        Thanks for helping the directory grow. Please check the existing 212 tools first.
         We avoid duplicates and we never publish exact prices.
   - type: dropdown
     id: track
     attributes:
       label: Which track?
       options:
-        - Full 155-tool directory
+        - Full directory (all categories)
         - Priority 30 (free tools for efficient building)
         - AI tools extra (agents, compute, local, frameworks, content)
     validations:

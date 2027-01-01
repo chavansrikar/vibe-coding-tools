@@ -267,6 +267,39 @@
       "best_for": "Business no-code apps"
     },
     {
+      "name": "ArtiGram",
+      "slug": "artigram",
+      "category": "all-in-one",
+      "description": "Community for publishing, running and remixing single-page artifacts made with Claude, ChatGPT and other AI assistants.",
+      "url": "https://artigram.cafeboon.com",
+      "pricing": "https://artigram.cafeboon.com/about",
+      "free_status": "Free",
+      "limits": "Free to browse, run and remix posts without an account. Posting needs a free account (Google or Microsoft sign-in). Posts are single-page HTML, React, SVG, Markdown or Mermaid artifacts up to 16 MB, sandboxed on a separate domain; no backend hosting.",
+      "best_for": "Sharing a vibe-coded page with a link",
+      "affiliation": "Submitted by SebastiaanBoon via issue #1, who disclosed they built ArtiGram.",
+      "pros": [
+        "Browse, run and remix artifacts in the browser — no downloads or account needed to try them.",
+        "Publish single-page HTML, React, SVG, Markdown or Mermaid artifacts up to 16 MB.",
+        "Post from Claude or ChatGPT via the MCP connector, or paste code / upload a file.",
+        "Updating a post keeps the same link, votes and comments; remixes link back to the original.",
+        "Artifacts run in an isolated sandbox on a separate domain, and posts/comments can be reported."
+      ],
+      "cons": [
+        "It is a sharing community, not a builder — you create the artifact in your AI assistant or editor first.",
+        "Single-page only: no backend, database or server-side code.",
+        "Posting requires a free account with Google or Microsoft sign-in.",
+        "Public, user-generated feed; run untrusted artifacts at your own judgement."
+      ],
+      "install_override": [
+        "Create a single-page artifact with Claude, ChatGPT or another assistant.",
+        "Open https://artigram.cafeboon.com and browse the feed — trying posts needs no account.",
+        "To post, sign in with Google or Microsoft and pick a community such as a/tools or a/games.",
+        "Paste the code, upload a file, or connect Claude/ChatGPT through the MCP connector at /connect.",
+        "Share the public link; later updates keep the same link and remixes link back to your post."
+      ],
+      "prompt": "Build a single-page flashcard app for learning JavaScript basics. Keep everything in one self-contained HTML file so I can post it on ArtiGram."
+    },
+    {
       "name": "Cursor",
       "slug": "cursor",
       "category": "ai-editors",

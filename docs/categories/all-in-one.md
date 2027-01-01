@@ -2,7 +2,7 @@
 
 Build a complete app from a single prompt — best first stop for beginners.
 
-**19 tools in this category.**
+**20 tools in this category.**
 
 | Tool | Free status | Best for | Guide |
 |---|---|---|---|
@@ -25,5 +25,6 @@ Build a complete app from a single prompt — best first stop for beginners.
 | Thunkable | Free tier | Learning mobile app logic | [Guide](../tools/thunkable.md) |
 | AppInventor (MIT) | Free | Kids and first-time builders | [Guide](../tools/appinventor-mit.md) |
 | SAP Build Apps (AppGyver) | Free starter | Business no-code apps | [Guide](../tools/sap-build-apps-appgyver.md) |
+| ArtiGram | Free | Sharing a vibe-coded page with a link | [Guide](../tools/artigram.md) |
 
 [← Back to full index](../../README.md)
