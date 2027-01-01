@@ -2,6 +2,8 @@
 
 > A beginner-friendly, all-in-one directory of **prompt-to-app AI tools** — with a separate guide, install steps, free-tier limits, and advantages for every tool.
 
+**[Browse the interactive website →](https://chavansrikar.github.io/vibe-coding-tools/)** — search and filter every guide in plain English, with honest free limits, starter steps and copyable prompts.
+
 **Vibe coding** means describing what you want in plain English and letting AI write the code. This repo collects **212 AI tools** across three tracks: 157 across 11 categories, [Priority 30](docs/PRIORITY-30.md) free building tools, and [25 extra tools](docs/AI-TOOLS-EXTRA.md) for agents, compute and content.
 
 > [!NOTE]
@@ -255,23 +257,29 @@ Then change **one thing at a time**: "make the button blue", "save tasks in the 
 ├── LICENSE                   # MIT
 ├── data/tools.json           # all tool data in one place
 ├── scripts/build_repo.py     # regenerates all guides from tools.json
+├── scripts/build_site.py     # builds the static website in docs/
 └── docs/
+    ├── index.html            # generated website shell
+    ├── site-data.js          # generated website data
+    ├── assets/               # hand-written website CSS, JS and icon
     ├── beginner-walkthrough.md
     ├── categories/           # one page per category
     └── tools/                # one guide per tool
 ```
 
-## Regenerating the guides
+## Regenerating the guides and website
 
-All content is generated from `data/tools.json`. Edit that file, then run:
+All content is generated from the data files. Edit the data, then run:
 
 ```bash
 python3 scripts/build_repo.py
 ```
 
+That rebuilds the full directory, Priority 30, AI tools extra and the static website (`docs/index.html` + `docs/site-data.js`). To rebuild only the website, run `python3 scripts/build_site.py`; `python3 scripts/build_site.py --check` verifies the generated site is in sync.
+
 ## Contributing
 
-Found a broken link or outdated limit? See [CONTRIBUTING.md](CONTRIBUTING.md). Pull requests welcome.
+Found a broken link or outdated limit? See [CONTRIBUTING.md](CONTRIBUTING.md), or suggest a tool through the [website form](https://chavansrikar.github.io/vibe-coding-tools/#/contribute). Pull requests welcome.
 
 ## License
 

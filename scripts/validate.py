@@ -245,6 +245,53 @@ for dirpath, dirnames, filenames in os.walk(ROOT):
             if not os.path.exists(os.path.normpath(os.path.join(dirpath, target))):
                 fail(f"{rel(page)}: broken internal link '{target}'")
 
+# Website: generated site sync, hand-authored sources and issue-form alignment.
+SITE_URL = "https://chavansrikar.github.io/vibe-coding-tools/"
+for path in (
+    "docs/assets/site.css",
+    "docs/assets/site.js",
+    "docs/assets/favicon.svg",
+    "docs/.nojekyll",
+):
+    if not os.path.exists(os.path.join(ROOT, path)):
+        fail(f"missing website source file: {path}")
+for path in ("docs/index.html", "docs/site-data.js"):
+    if not os.path.exists(os.path.join(ROOT, path)):
+        fail(f"missing generated website file: {path} — run python3 scripts/build_site.py")
+for path in ("README.md", "CONTRIBUTING.md"):
+    page = os.path.join(ROOT, path)
+    if os.path.exists(page):
+        text = open(page, encoding="utf-8").read()
+        if SITE_URL not in text:
+            fail(f"{path}: missing live website link {SITE_URL}")
+for path in (
+    "README.md",
+    "CONTRIBUTING.md",
+    ".github/ISSUE_TEMPLATE/config.yml",
+    ".github/ISSUE_TEMPLATE/add-tool.yml",
+    ".github/ISSUE_TEMPLATE/update-tool.yml",
+    "docs/index.html",
+    "docs/site-data.js",
+):
+    full = os.path.join(ROOT, path)
+    if os.path.exists(full):
+        text = open(full, encoding="utf-8").read()
+        if "/blob/main/" in text:
+            fail(f"{path}: links still point at /blob/main/ (default branch is master)")
+
+if not errors:
+    import subprocess
+
+    proc = subprocess.run(
+        [sys.executable, os.path.join(ROOT, "scripts", "build_site.py"), "--check"],
+        cwd=ROOT,
+        capture_output=True,
+        text=True,
+    )
+    if proc.returncode != 0:
+        output = (proc.stdout + proc.stderr).strip().replace("\n", " | ")
+        fail("website out of sync — " + (output or "scripts/build_site.py --check failed"))
+
 for message in warnings:
     print("WARN:", message)
 

@@ -1,8 +1,11 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Browse the full directory
+  - name: Browse the website
+    url: https://chavansrikar.github.io/vibe-coding-tools/
+    about: Search and filter all 212 guides with plain-English explanations.
+  - name: Browse the full directory on GitHub
     url: https://github.com/chavansrikar/vibe-coding-tools#all-tools
     about: Check the 212 existing tools before suggesting a new one.
   - name: Read the contribution guide
-    url: https://github.com/chavansrikar/vibe-coding-tools/blob/main/CONTRIBUTING.md
+    url: https://github.com/chavansrikar/vibe-coding-tools/blob/master/CONTRIBUTING.md
     about: Learn which data file to edit and how to validate your change.

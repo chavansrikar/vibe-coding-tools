@@ -6,8 +6,14 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for helping the directory grow. Please check the existing 212 tools first.
-        We avoid duplicates and we never publish exact prices.
+        Thanks for helping the directory grow. Please check the existing 212 tools first —
+        duplicates are usually closed. We never publish exact prices: describe limits
+        qualitatively and link to the official pricing page.
+
+        **Free status guide:** Free = free core · Free tier = free plan with limits ·
+        Free credits / Free trial / Free starter = limited free allowance ·
+        Open source = free to use and self-host · Limited / paid = partly paid ·
+        Paid / Paid (API) = reference only.
   - type: dropdown
     id: track
     attributes:
@@ -28,52 +34,86 @@ body:
     id: url
     attributes:
       label: Official website (https URL)
+      placeholder: https://example.com
     validations:
       required: true
   - type: input
     id: pricing
     attributes:
       label: Official pricing or limits page (https URL)
+      placeholder: https://example.com/pricing
     validations:
       required: true
   - type: dropdown
     id: free_status
     attributes:
       label: Free status
+      description: Pick the closest match. Use Paid or Paid (API) only for reference-only tools.
       options:
         - Free
         - Free tier
         - Free credits
         - Free trial
+        - Free starter
         - Open source
-        - Paid (reference only)
+        - Limited / paid
+        - Paid
+        - Paid (API)
+        - Free / varies
+        - Free to audit
     validations:
       required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category (full directory only)
+      description: Optional. Pick "Not sure" if you are unsure or this is for another track.
+      options:
+        - Not sure / maintainer decides
+        - All-in-one prompt → app builders
+        - AI code editors & IDEs
+        - Terminal / CLI AI agents
+        - General AI chat (code with prompts)
+        - UI, website & design generators
+        - No-code & low-code app builders
+        - Workflow & automation builders
+        - AI-app / agent builders
+        - Game, 3D & creative builders
+        - Local & self-hosted coding models
+        - Learn while you vibe
   - type: textarea
     id: description
     attributes:
       label: One-sentence description
+      description: Plain English — what does it do, and who is it for?
     validations:
       required: true
-  - type: textarea
+  - type: input
     id: best_for
     attributes:
       label: Best for (one short phrase)
+      placeholder: Your first app from one sentence
     validations:
       required: true
   - type: textarea
     id: limits
     attributes:
       label: What are the free limits?
-      description: Describe qualitatively. Do not quote exact prices.
+      description: Describe qualitatively — never quote exact prices.
+      placeholder: Free plan includes ...; paid plans add ...
     validations:
       required: true
+  - type: textarea
+    id: disclosure
+    attributes:
+      label: Affiliation or disclosure (optional)
+      description: Do you work for or did you build this tool? Telling us helps the directory stay honest; it is shown on the tool's page.
   - type: checkboxes
     id: checks
     attributes:
       label: Before submitting
       options:
-        - label: I searched the repo and this tool is not already listed.
+        - label: I searched the directory and this tool is not already listed.
           required: true
         - label: I verified the official links work.
           required: true

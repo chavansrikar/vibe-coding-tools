@@ -1,0 +1,36 @@
+name: Report an update or fix
+description: Report a broken link, changed free plan or outdated limit
+title: "[Update] "
+labels: ["update"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping keep the directory accurate. Tell us which tool changed
+        and, if you can, link to the official page that shows the change.
+  - type: input
+    id: tool
+    attributes:
+      label: Tool name
+      placeholder: e.g. Lovable
+    validations:
+      required: true
+  - type: input
+    id: site
+    attributes:
+      label: Official site or guide link
+      placeholder: https://...
+    validations:
+      required: true
+  - type: textarea
+    id: update
+    attributes:
+      label: What changed or what is wrong?
+      description: For example, free-tier limits, a broken link, or a renamed tool.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source link (optional)
+      description: Official pricing page, announcement or help article showing the change.

@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free Vibe Coding AI Tools — Plain-English Guides to 212 AI Tools</title>
+  <meta name="description" content="Plain-English guides to 212 free and open AI tools for vibe coding: what each tool does, honest free limits, beginner steps, example prompts, and a pre-filled GitHub form to suggest a new tool.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f5f7f9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0c131a" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://chavansrikar.github.io/vibe-coding-tools/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Vibe Tools">
+  <meta property="og:title" content="Free Vibe Coding AI Tools — Plain-English Guides to 212 AI Tools">
+  <meta property="og:description" content="Find the right AI tool to build your idea — even if you don't code. 212 plain-English guides with honest free limits, steps and example prompts.">
+  <meta property="og:url" content="https://chavansrikar.github.io/vibe-coding-tools/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Free Vibe Coding AI Tools — 212 Plain-English Guides">
+  <meta name="twitter:description" content="What each AI tool does, whether it's really free, and how to start. Search, filter and contribute via a pre-filled GitHub form.">
+  <script>
+    (function () {
+      var theme = null;
+      try { theme = localStorage.getItem('vibe-theme'); } catch (e) {}
+      if (theme !== 'light' && theme !== 'dark') {
+        theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/site.css?v=e66fda2558">
+  <script defer src="site-data.js?v=c8f269cf23"></script>
+  <script defer src="assets/site.js?v=719adf1beb"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#/" aria-label="Vibe Tools — home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.3L19 10l-5.1 1.7L12 17l-1.9-5.3L5 10l5.1-1.7L12 3z"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16z"/></svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">Vibe Tools</span>
+          <span class="brand__tag">Free AI directory</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#/tools" data-nav="tools">
+          <span class="nav-label nav-label--full">Browse tools</span>
+          <span class="nav-label nav-label--short" aria-hidden="true">Browse</span>
+        </a>
+        <a href="#/about" data-nav="about">
+          <span class="nav-label nav-label--full">How it works</span>
+          <span class="nav-label nav-label--short" aria-hidden="true">How</span>
+        </a>
+        <a href="#/contribute" data-nav="contribute" class="nav-cta">
+          <span class="nav-label nav-label--full">Suggest a tool</span>
+          <span class="nav-label nav-label--short" aria-hidden="true">Suggest</span>
+        </a>
+        <button type="button" class="icon-button" id="theme-toggle" aria-label="Switch color theme" title="Switch color theme">
+          <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="container boot-message">
+      <p>Loading the directory…</p>
+      <noscript>
+        <div class="callout callout--warn">
+          <strong>JavaScript is needed to search and browse this website.</strong>
+          You can still read every guide on GitHub:
+          <a href="https://github.com/chavansrikar/vibe-coding-tools#all-tools">browse all 212 tools in the README</a>.
+        </div>
+      </noscript>
+    </div>
+  </main>
+
+  <div id="route-announcer" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand brand--footer" href="#/" aria-label="Vibe Tools — home">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.3L19 10l-5.1 1.7L12 17l-1.9-5.3L5 10l5.1-1.7L12 3z"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16z"/></svg>
+          </span>
+          <span class="brand__text"><span class="brand__name">Vibe Tools</span></span>
+        </a>
+        <p>Plain-English guides to 212 free and open AI tools for building with AI. Search by goal, read the honest limits, and start with a ready-made prompt.</p>
+        <p class="footer-counts">157 full directory · 30 priority picks · 25 extra tools · 11 categories</p>
+      </div>
+      <nav class="footer-col" aria-label="Explore">
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="#/tools">All 212 tools</a></li>
+          <li><a href="#/tools?track=full">Full directory</a></li>
+          <li><a href="#/tools?track=priority">Priority 30</a></li>
+          <li><a href="#/tools?track=extra">AI tools extra</a></li>
+          <li><a href="#/contribute">Suggest a tool</a></li>
+          <li><a href="#/about">How it works</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Learn and contribute">
+        <h2>Learn &amp; contribute</h2>
+        <ul>
+          <li><a href="https://github.com/chavansrikar/vibe-coding-tools/blob/master/docs/beginner-walkthrough.md" target="_blank" rel="noopener noreferrer">Beginner walkthrough<span class="sr-only"> (opens in new tab)</span></a></li>
+          <li><a href="https://github.com/chavansrikar/vibe-coding-tools/blob/master/docs/FAQ.md" target="_blank" rel="noopener noreferrer">FAQ<span class="sr-only"> (opens in new tab)</span></a></li>
+          <li><a href="https://github.com/chavansrikar/vibe-coding-tools/blob/master/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">Contributing guide<span class="sr-only"> (opens in new tab)</span></a></li>
+          <li><a href="https://github.com/chavansrikar/vibe-coding-tools/issues" target="_blank" rel="noopener noreferrer">Issues on GitHub<span class="sr-only"> (opens in new tab)</span></a></li>
+          <li><a href="https://github.com/chavansrikar/vibe-coding-tools" target="_blank" rel="noopener noreferrer">Source repository<span class="sr-only"> (opens in new tab)</span></a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <p><strong>Honest note:</strong> free plans, credits and limits change often. Every guide links to the official pricing page — always check there before relying on a free tier. This community-maintained directory is not affiliated with the tools listed.</p>
+      <p class="footer-meta">Community-maintained · Open source under the MIT License · <a href="https://github.com/chavansrikar/vibe-coding-tools/blob/master/LICENSE" target="_blank" rel="noopener noreferrer">License<span class="sr-only"> (opens in new tab)</span></a></p>
+    </div>
+  </footer>
+</body>
+</html>

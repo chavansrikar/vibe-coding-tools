@@ -731,6 +731,8 @@ lines.append("# Free Vibe Coding AI Tools")
 lines.append("")
 lines.append("> A beginner-friendly, all-in-one directory of **prompt-to-app AI tools** — with a separate guide, install steps, free-tier limits, and advantages for every tool.")
 lines.append("")
+lines.append("**[Browse the interactive website →](https://chavansrikar.github.io/vibe-coding-tools/)** — search and filter every guide in plain English, with honest free limits, starter steps and copyable prompts.")
+lines.append("")
 lines.append("**Vibe coding** means describing what you want in plain English and letting AI write the code. This repo collects **{} tools** across **{} categories**.".format(len(TOOLS), len(CATS)))
 lines.append("")
 lines.append("> [!NOTE]")
@@ -800,23 +802,29 @@ lines.append("├── CONTRIBUTING.md")
 lines.append("├── LICENSE                   # MIT")
 lines.append("├── data/tools.json           # all tool data in one place")
 lines.append("├── scripts/build_repo.py     # regenerates all guides from tools.json")
+lines.append("├── scripts/build_site.py     # builds the static website in docs/")
 lines.append("└── docs/")
+lines.append("    ├── index.html            # generated website shell")
+lines.append("    ├── site-data.js          # generated website data")
+lines.append("    ├── assets/               # hand-written website CSS, JS and icon")
 lines.append("    ├── beginner-walkthrough.md")
 lines.append("    ├── categories/           # one page per category")
 lines.append("    └── tools/                # one guide per tool")
 lines.append("```")
 lines.append("")
-lines.append("## Regenerating the guides")
+lines.append("## Regenerating the guides and website")
 lines.append("")
-lines.append("All content is generated from `data/tools.json`. Edit that file, then run:")
+lines.append("All content is generated from the data files. Edit the data, then run:")
 lines.append("")
 lines.append("```bash")
 lines.append("python3 scripts/build_repo.py")
 lines.append("```")
 lines.append("")
+lines.append("That rebuilds the full directory, Priority 30, AI tools extra and the static website (`docs/index.html` + `docs/site-data.js`). To rebuild only the website, run `python3 scripts/build_site.py`; `python3 scripts/build_site.py --check` verifies the generated site is in sync.")
+lines.append("")
 lines.append("## Contributing")
 lines.append("")
-lines.append("Found a broken link or outdated limit? See [CONTRIBUTING.md](CONTRIBUTING.md). Pull requests welcome.")
+lines.append("Found a broken link or outdated limit? See [CONTRIBUTING.md](CONTRIBUTING.md), or suggest a tool through the [website form](https://chavansrikar.github.io/vibe-coding-tools/#/contribute). Pull requests welcome.")
 lines.append("")
 lines.append("## License")
 lines.append("")
@@ -871,20 +879,30 @@ contrib = """# Contributing
 
 Thanks for helping improve this list!
 
+**Website:** <https://chavansrikar.github.io/vibe-coding-tools/> — browse, search and filter all 212 guides in plain English, and suggest a tool through the pre-filled GitHub form.
+
 ## Ways to contribute
 - Fix a broken link or outdated free-tier limit.
-- Add a new tool (open an issue first so we can avoid duplicates).
+- Add a new tool through the [Add an AI tool issue form](https://github.com/chavansrikar/vibe-coding-tools/issues/new?template=add-tool.yml) or the website's [Suggest a tool](https://chavansrikar.github.io/vibe-coding-tools/#/contribute) page (open an issue first so we can avoid duplicates).
+- Report a changed free plan with the [Update a tool issue form](https://github.com/chavansrikar/vibe-coding-tools/issues/new?template=update-tool.yml).
 - Improve an install guide with clearer steps.
 
 ## Adding a tool
-1. Edit `data/tools.json` and add an entry with: name, slug, category, description, url, pricing, free_status, limits, best_for.
-2. Run `python3 scripts/build_repo.py` to regenerate all guides.
-3. Commit both the data file and generated guides.
+1. Edit the matching data file: `data/tools.json`, `data/priority_tools.json` or `data/ai_tools_extra.json` (see the track table below). Entries need: name, slug, url, pricing, free_status, limits, best_for, and category for the full directory.
+2. Run `python3 scripts/validate.py`.
+3. Run `python3 scripts/build_repo.py` to regenerate all guides and the website, or run the matching build script plus `python3 scripts/build_site.py`.
+4. Commit the data file, the generated guides and the regenerated website files (`docs/index.html`, `docs/site-data.js`).
+
+## Website
+The public website lives in `docs/` and is published with GitHub Pages. `python3 scripts/build_site.py` generates `docs/index.html` and `docs/site-data.js` from the three data files and the generated guides; `docs/assets/` holds the hand-written CSS, JS and icon. Do not edit generated website files by hand.
 
 ## Style
 - Keep descriptions beginner-friendly and jargon-free.
 - Never state exact prices — they change. Describe limits qualitatively and link to official pricing.
 - Be honest: mark paid/reference-only tools clearly.
+- Include an affiliation note when you work on or built a listed tool.
+- No personal data, real credentials or private account names.
+- Respect the [Code of Conduct](CODE_OF_CONDUCT.md) and [Security policy](SECURITY.md).
 
 ## License
 By contributing you agree your work is licensed under the MIT License.
@@ -928,6 +946,10 @@ with open(os.path.join(ROOT, "data", "tools.json"), "w", encoding="utf-8") as f:
 # These scripts run their generation at import time.
 import build_priority  # noqa: F401
 import build_extra  # noqa: F401
+
+# Rebuild the static website in docs/ from the three tracks and their guides.
+import build_site
+build_site.main([])
 
 # copy generator into repo scripts (with a loader that reads json if present)
 gen_source = open(__file__, "r", encoding="utf-8").read()

@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/chavansrikar/vibe-coding-tools/blob/main/data/schema.json",
+  "$id": "https://github.com/chavansrikar/vibe-coding-tools/blob/master/data/schema.json",
   "title": "Vibe coding tools directory entry",
   "description": "Schema shared by tools.json, priority_tools.json and ai_tools_extra.json. Free-tier wording must stay qualitative.",
   "type": "object",

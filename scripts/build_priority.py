@@ -208,17 +208,12 @@ csection = (
     "in addition to the fields listed above.\n\n"
     "## Contribution flow\n\n"
     "1. Search all three data files first — duplicates are rejected.\n"
-    "2. Open an issue with the **Add an AI tool** template, or claim an existing one.\n"
+    "2. Open an issue with the **Add an AI tool** template (or the website's Suggest a tool form), or claim an existing one.\n"
     "3. Edit the correct data file. Use a kebab-case `slug` and only `https://` links.\n"
     "4. Describe free limits qualitatively and link to official pricing. Never quote exact prices.\n"
-    "5. Run `python3 scripts/validate.py` — it checks duplicates, ranks, required fields and generated guides.\n"
-    "6. Run the matching build command and commit the data file **and** the generated guides.\n"
+    "5. Run `python3 scripts/validate.py` — it checks duplicates, ranks, required fields, generated guides and website sync.\n"
+    "6. Run the matching build command (or `python3 scripts/build_repo.py`, which rebuilds all three tracks and the website) and commit the data file, generated guides and regenerated website files.\n"
     "7. Fill in the pull request template. CI reruns validation on every pull request.\n\n"
-    "## Style rules\n\n"
-    "- Beginner-friendly, jargon-free descriptions.\n"
-    "- No personal data, real credentials or private account names.\n"
-    "- Be honest: mark paid or reference-only tools clearly.\n"
-    "- Respect the [Code of Conduct](CODE_OF_CONDUCT.md) and [Security policy](SECURITY.md).\n\n"
     + cend
 )
 if cstart in contrib and cend in contrib:

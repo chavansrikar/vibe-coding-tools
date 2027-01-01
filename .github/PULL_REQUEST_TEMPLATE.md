@@ -6,10 +6,10 @@ Closes #
 
 ## Track
 
-- [ ] Full 155-tool directory (`data/tools.json`)
+- [ ] Full directory — 157 tools (`data/tools.json`)
 - [ ] Priority 30 (`data/priority_tools.json`)
 - [ ] AI tools extra (`data/ai_tools_extra.json`)
-- [ ] Docs, SEO or contribution infrastructure
+- [ ] Website, docs, SEO or contribution infrastructure
 
 ## Checklist
 
@@ -18,6 +18,7 @@ Closes #
 - [ ] Free status is qualitative; no exact prices are stated.
 - [ ] I ran `python3 scripts/validate.py` and it passed.
 - [ ] I ran the matching build script and committed the generated guides.
+- [ ] I ran `python3 scripts/build_site.py` and committed `docs/index.html` and `docs/site-data.js` if they changed.
 - [ ] No API keys, tokens or personal information appear in the change.
 
 ## How to verify
